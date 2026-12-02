@@ -1,0 +1,32 @@
+{
+  "model": "A: E1 model, mapped",
+  "n": 800,
+  "accuracy": 0.8588,
+  "macro_f1": 0.8576,
+  "per_class": {
+    "defect": {
+      "precision": 0.8034,
+      "recall": 0.95,
+      "f1": 0.8706,
+      "support": 400
+    },
+    "premium": {
+      "precision": 0.9388,
+      "recall": 0.7675,
+      "f1": 0.8446,
+      "support": 400
+    }
+  },
+  "confusion_rows_true_cols_pred": [
+    [
+      380,
+      20
+    ],
+    [
+      93,
+      307
+    ]
+  ],
+  "false_premium": 20,
+  "missed_premium": 93
+}

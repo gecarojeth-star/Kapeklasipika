@@ -1,0 +1,71 @@
+{
+  "seed": 42,
+  "img_size": 224,
+  "batch": 32,
+  "dropout": 0.3,
+  "start_weights": "imagenet",
+  "head_lr": 0.001,
+  "head_epochs": 15,
+  "ft_lr": 1e-05,
+  "ft_epochs": 30,
+  "unfreeze_last": 40,
+  "patience": 5,
+  "monitor": "val_loss",
+  "augmentation": {
+    "flip": "horizontal_and_vertical",
+    "rotation": 0.1,
+    "zoom": 0.1,
+    "translate": 0.05,
+    "brightness": 0.15,
+    "contrast": 0.15
+  },
+  "sample_weight_rule": "group (usk/phone x defect/premium) balanced, capped at 5",
+  "weights_per_group": {
+    "usk/premium": 0.685,
+    "usk/defect": 0.685,
+    "phone/premium": 2.807,
+    "phone/defect": 6.008
+  },
+  "stage1": {
+    "epochs_run": 13,
+    "minutes": 9.0,
+    "best_val_loss": 0.3124
+  },
+  "trainable_params": 1665922,
+  "stage2": {
+    "epochs_run": 18,
+    "minutes": 12.4,
+    "best_val_loss": 0.2258
+  },
+  "val_results": {
+    "usk/defect": {
+      "n": 400,
+      "accuracy": 0.925
+    },
+    "usk/premium": {
+      "n": 400,
+      "accuracy": 0.8975
+    },
+    "own/premium": {
+      "n": 45,
+      "accuracy": 1.0
+    },
+    "new/defect": {
+      "n": 11,
+      "accuracy": 0.4545
+    },
+    "new/premium": {
+      "n": 21,
+      "accuracy": 0.7619
+    }
+  },
+  "hardware": {
+    "gpu": "Tesla T4",
+    "tensorflow": "2.21.0",
+    "python": "3.13.16"
+  },
+  "counts": {
+    "train": 2738,
+    "val": 877
+  }
+}

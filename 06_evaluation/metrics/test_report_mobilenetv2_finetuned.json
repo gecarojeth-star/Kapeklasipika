@@ -1,0 +1,34 @@
+{
+  "model": "mobilenetv2_finetuned",
+  "accuracy": 0.8593,
+  "macro_precision": 0.8613,
+  "macro_recall": 0.8593,
+  "macro_f1": 0.8587,
+  "per_class": {
+    "defect": {
+      "precision": 0.8644,
+      "recall": 0.8125,
+      "f1-score": 0.8376,
+      "support": 400.0
+    },
+    "longberry": {
+      "precision": 0.9171,
+      "recall": 0.885,
+      "f1-score": 0.9008,
+      "support": 400.0
+    },
+    "peaberry": {
+      "precision": 0.8174,
+      "recall": 0.9424,
+      "f1-score": 0.8754,
+      "support": 399.0
+    },
+    "premium": {
+      "precision": 0.8462,
+      "recall": 0.7975,
+      "f1-score": 0.8211,
+      "support": 400.0
+    }
+  },
+  "beats_paper_benchmark": true
+}

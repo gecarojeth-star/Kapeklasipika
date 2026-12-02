@@ -1,0 +1,56 @@
+{
+  "seed": 42,
+  "img_size": 224,
+  "batch": 32,
+  "dropout": 0.3,
+  "start_weights": "imagenet",
+  "head_lr": 0.001,
+  "head_epochs": 15,
+  "ft_lr": 1e-05,
+  "ft_epochs": 30,
+  "unfreeze_last": 40,
+  "patience": 5,
+  "monitor": "val_loss",
+  "augmentation": {
+    "flip": "horizontal_and_vertical",
+    "rotation": 0.1,
+    "zoom": 0.1,
+    "translate": 0.05,
+    "brightness": 0.15,
+    "contrast": 0.15
+  },
+  "class_weight": {
+    "defect": 1.0875,
+    "premium": 0.9255
+  },
+  "stage1": {
+    "epochs_run": 13,
+    "minutes": 10.3,
+    "best_val_loss": 0.2785
+  },
+  "trainable_params": 1665922,
+  "stage2": {
+    "epochs_run": 16,
+    "minutes": 12.0,
+    "best_val_loss": 0.1861
+  },
+  "val_results": {
+    "usk": {
+      "n": 800,
+      "accuracy": 0.9087
+    },
+    "own": {
+      "n": 45,
+      "accuracy": 1.0
+    }
+  },
+  "hardware": {
+    "gpu": "Tesla T4",
+    "tensorflow": "2.21.0",
+    "python": "3.13.16"
+  },
+  "counts": {
+    "train": 2610,
+    "val": 845
+  }
+}

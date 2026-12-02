@@ -1,0 +1,4 @@
+seed=42
+own split: 45 own_eval / 45 val / rest train
+stratified by collection day and image size; near-duplicate groups (phash<=2 plus forced pairs) kept together
+USK images keep their original train/val/test split

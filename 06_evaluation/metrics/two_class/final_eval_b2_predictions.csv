@@ -1,0 +1,896 @@
+set,path,true,pred,prob_premium,ratio,flagged
+usk_test,data set premium and defect only/data set/test/premium/1600.jpg,premium,premium,0.9966,0.602,False
+usk_test,data set premium and defect only/data set/test/premium/1601.jpg,premium,premium,0.9928,0.743,False
+usk_test,data set premium and defect only/data set/test/premium/1602.jpg,premium,premium,0.9828,0.58,False
+usk_test,data set premium and defect only/data set/test/premium/1603.jpg,premium,premium,0.9362,0.759,False
+usk_test,data set premium and defect only/data set/test/premium/1604.jpg,premium,premium,0.9891,0.866,False
+usk_test,data set premium and defect only/data set/test/premium/1605.jpg,premium,premium,0.9473,0.618,False
+usk_test,data set premium and defect only/data set/test/premium/1606.jpg,premium,premium,0.9781,0.639,False
+usk_test,data set premium and defect only/data set/test/premium/1607.jpg,premium,premium,0.9941,0.576,False
+usk_test,data set premium and defect only/data set/test/premium/1608.jpg,premium,premium,0.9759,0.588,False
+usk_test,data set premium and defect only/data set/test/premium/1609.jpg,premium,defect,0.1675,0.703,False
+usk_test,data set premium and defect only/data set/test/premium/1610.jpg,premium,premium,0.9816,0.629,False
+usk_test,data set premium and defect only/data set/test/premium/1611.jpg,premium,defect,0.4409,0.573,False
+usk_test,data set premium and defect only/data set/test/premium/1612.jpg,premium,premium,0.9928,0.464,False
+usk_test,data set premium and defect only/data set/test/premium/1613.jpg,premium,premium,0.9772,1.103,True
+usk_test,data set premium and defect only/data set/test/premium/1614.jpg,premium,premium,0.9504,0.815,False
+usk_test,data set premium and defect only/data set/test/premium/1615.jpg,premium,premium,0.9183,0.677,False
+usk_test,data set premium and defect only/data set/test/premium/1616.jpg,premium,premium,0.9107,0.684,False
+usk_test,data set premium and defect only/data set/test/premium/1617.jpg,premium,premium,0.9306,0.602,False
+usk_test,data set premium and defect only/data set/test/premium/1618.jpg,premium,premium,0.9853,0.575,False
+usk_test,data set premium and defect only/data set/test/premium/1619.jpg,premium,premium,0.5818,0.604,False
+usk_test,data set premium and defect only/data set/test/premium/1620.jpg,premium,premium,0.98,1.003,True
+usk_test,data set premium and defect only/data set/test/premium/1621.jpg,premium,premium,0.9972,0.744,False
+usk_test,data set premium and defect only/data set/test/premium/1622.jpg,premium,premium,0.9863,0.593,False
+usk_test,data set premium and defect only/data set/test/premium/1623.jpg,premium,premium,0.6037,0.484,False
+usk_test,data set premium and defect only/data set/test/premium/1624.jpg,premium,premium,0.8362,0.653,False
+usk_test,data set premium and defect only/data set/test/premium/1625.jpg,premium,premium,0.9639,0.643,False
+usk_test,data set premium and defect only/data set/test/premium/1626.jpg,premium,defect,0.4817,0.689,False
+usk_test,data set premium and defect only/data set/test/premium/1627.jpg,premium,premium,0.986,0.653,False
+usk_test,data set premium and defect only/data set/test/premium/1628.jpg,premium,premium,0.9825,0.73,False
+usk_test,data set premium and defect only/data set/test/premium/1629.jpg,premium,premium,0.8843,0.47,False
+usk_test,data set premium and defect only/data set/test/premium/1630.jpg,premium,premium,0.9833,0.845,False
+usk_test,data set premium and defect only/data set/test/premium/1631.jpg,premium,premium,0.9381,0.781,False
+usk_test,data set premium and defect only/data set/test/premium/1632.jpg,premium,defect,0.031,0.567,False
+usk_test,data set premium and defect only/data set/test/premium/1633.jpg,premium,premium,0.996,0.757,False
+usk_test,data set premium and defect only/data set/test/premium/1634.jpg,premium,premium,0.953,0.577,False
+usk_test,data set premium and defect only/data set/test/premium/1635.jpg,premium,premium,0.9101,0.749,False
+usk_test,data set premium and defect only/data set/test/premium/1636.jpg,premium,premium,0.9632,0.731,False
+usk_test,data set premium and defect only/data set/test/premium/1637.jpg,premium,premium,0.944,0.671,False
+usk_test,data set premium and defect only/data set/test/premium/1638.jpg,premium,premium,0.9952,0.524,False
+usk_test,data set premium and defect only/data set/test/premium/1639.jpg,premium,premium,0.9958,0.444,False
+usk_test,data set premium and defect only/data set/test/premium/1640.jpg,premium,defect,0.4868,0.586,False
+usk_test,data set premium and defect only/data set/test/premium/1641.jpg,premium,premium,0.9414,0.645,False
+usk_test,data set premium and defect only/data set/test/premium/1642.jpg,premium,premium,0.9912,0.443,False
+usk_test,data set premium and defect only/data set/test/premium/1643.jpg,premium,premium,0.9222,0.551,False
+usk_test,data set premium and defect only/data set/test/premium/1644.jpg,premium,premium,0.9597,0.964,False
+usk_test,data set premium and defect only/data set/test/premium/1645.jpg,premium,premium,0.957,0.641,False
+usk_test,data set premium and defect only/data set/test/premium/1646.jpg,premium,premium,0.9979,0.611,False
+usk_test,data set premium and defect only/data set/test/premium/1647.jpg,premium,premium,0.957,0.778,False
+usk_test,data set premium and defect only/data set/test/premium/1648.jpg,premium,premium,0.9949,0.511,False
+usk_test,data set premium and defect only/data set/test/premium/1649.jpg,premium,premium,0.9066,0.918,False
+usk_test,data set premium and defect only/data set/test/premium/1650.jpg,premium,premium,0.9906,0.569,False
+usk_test,data set premium and defect only/data set/test/premium/1651.jpg,premium,premium,0.989,0.786,False
+usk_test,data set premium and defect only/data set/test/premium/1652.jpg,premium,premium,0.9881,0.867,False
+usk_test,data set premium and defect only/data set/test/premium/1653.jpg,premium,premium,0.9837,0.449,False
+usk_test,data set premium and defect only/data set/test/premium/1654.jpg,premium,premium,0.9968,0.449,False
+usk_test,data set premium and defect only/data set/test/premium/1655.jpg,premium,premium,0.6987,0.517,False
+usk_test,data set premium and defect only/data set/test/premium/1656.jpg,premium,premium,0.9943,0.393,False
+usk_test,data set premium and defect only/data set/test/premium/1657.jpg,premium,defect,0.0211,0.531,False
+usk_test,data set premium and defect only/data set/test/premium/1658.jpg,premium,premium,0.9117,0.909,False
+usk_test,data set premium and defect only/data set/test/premium/1659.jpg,premium,premium,0.9943,0.507,False
+usk_test,data set premium and defect only/data set/test/premium/1660.jpg,premium,premium,0.9933,0.389,False
+usk_test,data set premium and defect only/data set/test/premium/1661.jpg,premium,premium,0.9898,0.732,False
+usk_test,data set premium and defect only/data set/test/premium/1662.jpg,premium,defect,0.3315,0.539,False
+usk_test,data set premium and defect only/data set/test/premium/1663.jpg,premium,premium,0.9855,0.663,False
+usk_test,data set premium and defect only/data set/test/premium/1664.jpg,premium,defect,0.2126,0.878,False
+usk_test,data set premium and defect only/data set/test/premium/1665.jpg,premium,premium,0.9957,0.661,False
+usk_test,data set premium and defect only/data set/test/premium/1666.jpg,premium,premium,0.8147,0.911,False
+usk_test,data set premium and defect only/data set/test/premium/1667.jpg,premium,premium,0.9775,0.692,False
+usk_test,data set premium and defect only/data set/test/premium/1668.jpg,premium,premium,0.9644,0.832,False
+usk_test,data set premium and defect only/data set/test/premium/1669.jpg,premium,premium,0.9936,0.571,False
+usk_test,data set premium and defect only/data set/test/premium/1670.jpg,premium,premium,0.9472,0.652,False
+usk_test,data set premium and defect only/data set/test/premium/1671.jpg,premium,premium,0.9922,0.662,False
+usk_test,data set premium and defect only/data set/test/premium/1672.jpg,premium,premium,0.9814,0.538,False
+usk_test,data set premium and defect only/data set/test/premium/1673.jpg,premium,premium,0.9725,0.632,False
+usk_test,data set premium and defect only/data set/test/premium/1674.jpg,premium,premium,0.8692,0.662,False
+usk_test,data set premium and defect only/data set/test/premium/1675.jpg,premium,premium,0.9636,0.834,False
+usk_test,data set premium and defect only/data set/test/premium/1676.jpg,premium,premium,0.8217,0.954,False
+usk_test,data set premium and defect only/data set/test/premium/1677.jpg,premium,defect,0.0081,0.953,False
+usk_test,data set premium and defect only/data set/test/premium/1678.jpg,premium,premium,0.9959,0.591,False
+usk_test,data set premium and defect only/data set/test/premium/1679.jpg,premium,premium,0.9664,0.704,False
+usk_test,data set premium and defect only/data set/test/premium/1680.jpg,premium,premium,0.9963,0.489,False
+usk_test,data set premium and defect only/data set/test/premium/1681.jpg,premium,premium,0.9972,0.88,False
+usk_test,data set premium and defect only/data set/test/premium/1682.jpg,premium,premium,0.9399,0.721,False
+usk_test,data set premium and defect only/data set/test/premium/1683.jpg,premium,premium,0.9505,0.764,False
+usk_test,data set premium and defect only/data set/test/premium/1684.jpg,premium,premium,0.8071,0.542,False
+usk_test,data set premium and defect only/data set/test/premium/1685.jpg,premium,defect,0.0255,0.681,False
+usk_test,data set premium and defect only/data set/test/premium/1686.jpg,premium,premium,0.976,0.845,False
+usk_test,data set premium and defect only/data set/test/premium/1687.jpg,premium,premium,0.9632,0.638,False
+usk_test,data set premium and defect only/data set/test/premium/1688.jpg,premium,premium,0.9943,0.527,False
+usk_test,data set premium and defect only/data set/test/premium/1689.jpg,premium,premium,0.9962,0.659,False
+usk_test,data set premium and defect only/data set/test/premium/1690.jpg,premium,premium,0.9882,0.472,False
+usk_test,data set premium and defect only/data set/test/premium/1691.jpg,premium,premium,0.8975,0.871,False
+usk_test,data set premium and defect only/data set/test/premium/1692.jpg,premium,premium,0.9476,0.747,False
+usk_test,data set premium and defect only/data set/test/premium/1693.jpg,premium,premium,0.9967,0.639,False
+usk_test,data set premium and defect only/data set/test/premium/1694.jpg,premium,premium,0.9691,0.559,False
+usk_test,data set premium and defect only/data set/test/premium/1695.jpg,premium,premium,0.9846,0.652,False
+usk_test,data set premium and defect only/data set/test/premium/1696.jpg,premium,premium,0.9917,0.731,False
+usk_test,data set premium and defect only/data set/test/premium/1697.jpg,premium,premium,0.9592,0.627,False
+usk_test,data set premium and defect only/data set/test/premium/1698.jpg,premium,premium,0.6451,0.63,False
+usk_test,data set premium and defect only/data set/test/premium/1699.jpg,premium,premium,0.9994,0.589,False
+usk_test,data set premium and defect only/data set/test/premium/1700.jpg,premium,premium,0.9957,0.65,False
+usk_test,data set premium and defect only/data set/test/premium/1701.jpg,premium,premium,0.9965,0.561,False
+usk_test,data set premium and defect only/data set/test/premium/1702.jpg,premium,premium,0.6834,0.897,False
+usk_test,data set premium and defect only/data set/test/premium/1703.jpg,premium,premium,0.9959,0.673,False
+usk_test,data set premium and defect only/data set/test/premium/1704.jpg,premium,premium,0.9851,0.758,False
+usk_test,data set premium and defect only/data set/test/premium/1705.jpg,premium,premium,0.9872,0.534,False
+usk_test,data set premium and defect only/data set/test/premium/1706.jpg,premium,premium,0.983,0.786,False
+usk_test,data set premium and defect only/data set/test/premium/1707.jpg,premium,premium,0.9918,0.601,False
+usk_test,data set premium and defect only/data set/test/premium/1708.jpg,premium,premium,0.9694,0.821,False
+usk_test,data set premium and defect only/data set/test/premium/1709.jpg,premium,premium,0.9723,0.594,False
+usk_test,data set premium and defect only/data set/test/premium/1710.jpg,premium,premium,0.9672,0.646,False
+usk_test,data set premium and defect only/data set/test/premium/1711.jpg,premium,premium,0.983,0.61,False
+usk_test,data set premium and defect only/data set/test/premium/1712.jpg,premium,premium,0.9652,0.626,False
+usk_test,data set premium and defect only/data set/test/premium/1713.jpg,premium,premium,0.9831,0.786,False
+usk_test,data set premium and defect only/data set/test/premium/1714.jpg,premium,premium,0.9909,0.605,False
+usk_test,data set premium and defect only/data set/test/premium/1715.jpg,premium,premium,0.8068,0.578,False
+usk_test,data set premium and defect only/data set/test/premium/1716.jpg,premium,premium,0.9761,0.649,False
+usk_test,data set premium and defect only/data set/test/premium/1717.jpg,premium,premium,0.9856,0.771,False
+usk_test,data set premium and defect only/data set/test/premium/1718.jpg,premium,premium,0.9984,0.879,False
+usk_test,data set premium and defect only/data set/test/premium/1719.jpg,premium,premium,0.9917,0.638,False
+usk_test,data set premium and defect only/data set/test/premium/1720.jpg,premium,premium,0.9985,0.546,False
+usk_test,data set premium and defect only/data set/test/premium/1721.jpg,premium,premium,0.9918,0.693,False
+usk_test,data set premium and defect only/data set/test/premium/1722.jpg,premium,premium,0.995,0.59,False
+usk_test,data set premium and defect only/data set/test/premium/1723.jpg,premium,premium,0.9759,0.84,False
+usk_test,data set premium and defect only/data set/test/premium/1724.jpg,premium,premium,0.9921,0.559,False
+usk_test,data set premium and defect only/data set/test/premium/1725.jpg,premium,premium,0.9196,0.396,False
+usk_test,data set premium and defect only/data set/test/premium/1726.jpg,premium,premium,0.837,0.459,False
+usk_test,data set premium and defect only/data set/test/premium/1727.jpg,premium,premium,0.6746,0.757,False
+usk_test,data set premium and defect only/data set/test/premium/1728.jpg,premium,premium,0.8651,0.624,False
+usk_test,data set premium and defect only/data set/test/premium/1729.jpg,premium,defect,0.0393,0.672,False
+usk_test,data set premium and defect only/data set/test/premium/1730.jpg,premium,premium,0.9167,0.546,False
+usk_test,data set premium and defect only/data set/test/premium/1731.jpg,premium,premium,0.9646,0.904,False
+usk_test,data set premium and defect only/data set/test/premium/1732.jpg,premium,defect,0.0195,0.746,False
+usk_test,data set premium and defect only/data set/test/premium/1733.jpg,premium,premium,0.9252,0.586,False
+usk_test,data set premium and defect only/data set/test/premium/1734.jpg,premium,premium,0.8923,0.609,False
+usk_test,data set premium and defect only/data set/test/premium/1735.jpg,premium,premium,0.9949,0.46,False
+usk_test,data set premium and defect only/data set/test/premium/1736.jpg,premium,premium,0.8843,0.699,False
+usk_test,data set premium and defect only/data set/test/premium/1737.jpg,premium,premium,0.824,0.358,False
+usk_test,data set premium and defect only/data set/test/premium/1738.jpg,premium,premium,0.9007,0.507,False
+usk_test,data set premium and defect only/data set/test/premium/1739.jpg,premium,premium,0.881,0.664,False
+usk_test,data set premium and defect only/data set/test/premium/1740.jpg,premium,premium,0.9446,0.661,False
+usk_test,data set premium and defect only/data set/test/premium/1741.jpg,premium,premium,0.9949,0.588,False
+usk_test,data set premium and defect only/data set/test/premium/1742.jpg,premium,premium,0.6848,0.8,False
+usk_test,data set premium and defect only/data set/test/premium/1743.jpg,premium,premium,0.8194,0.545,False
+usk_test,data set premium and defect only/data set/test/premium/1744.jpg,premium,premium,0.9696,0.508,False
+usk_test,data set premium and defect only/data set/test/premium/1745.jpg,premium,premium,0.9901,0.425,False
+usk_test,data set premium and defect only/data set/test/premium/1746.jpg,premium,premium,0.6228,0.67,False
+usk_test,data set premium and defect only/data set/test/premium/1747.jpg,premium,premium,0.9794,1.068,True
+usk_test,data set premium and defect only/data set/test/premium/1748.jpg,premium,premium,0.9825,0.452,False
+usk_test,data set premium and defect only/data set/test/premium/1749.jpg,premium,premium,0.9891,0.528,False
+usk_test,data set premium and defect only/data set/test/premium/1750.jpg,premium,premium,0.9448,0.483,False
+usk_test,data set premium and defect only/data set/test/premium/1751.jpg,premium,premium,0.9685,0.596,False
+usk_test,data set premium and defect only/data set/test/premium/1752.jpg,premium,premium,0.9865,0.735,False
+usk_test,data set premium and defect only/data set/test/premium/1753.jpg,premium,premium,0.9953,0.336,False
+usk_test,data set premium and defect only/data set/test/premium/1754.jpg,premium,premium,0.9197,0.623,False
+usk_test,data set premium and defect only/data set/test/premium/1755.jpg,premium,premium,0.9519,0.559,False
+usk_test,data set premium and defect only/data set/test/premium/1756.jpg,premium,premium,0.9956,0.424,False
+usk_test,data set premium and defect only/data set/test/premium/1757.jpg,premium,premium,0.5017,0.524,False
+usk_test,data set premium and defect only/data set/test/premium/1758.jpg,premium,premium,0.8053,0.397,False
+usk_test,data set premium and defect only/data set/test/premium/1759.jpg,premium,premium,0.9865,0.235,False
+usk_test,data set premium and defect only/data set/test/premium/1760.jpg,premium,premium,0.8328,0.438,False
+usk_test,data set premium and defect only/data set/test/premium/1761.jpg,premium,defect,0.3008,0.579,False
+usk_test,data set premium and defect only/data set/test/premium/1762.jpg,premium,premium,0.997,0.493,False
+usk_test,data set premium and defect only/data set/test/premium/1763.jpg,premium,premium,0.9962,0.409,False
+usk_test,data set premium and defect only/data set/test/premium/1764.jpg,premium,premium,0.9975,0.513,False
+usk_test,data set premium and defect only/data set/test/premium/1765.jpg,premium,premium,0.9765,0.489,False
+usk_test,data set premium and defect only/data set/test/premium/1766.jpg,premium,premium,0.8156,0.691,False
+usk_test,data set premium and defect only/data set/test/premium/1767.jpg,premium,premium,0.9966,0.337,False
+usk_test,data set premium and defect only/data set/test/premium/1768.jpg,premium,premium,0.9674,0.547,False
+usk_test,data set premium and defect only/data set/test/premium/1769.jpg,premium,premium,0.9822,0.37,False
+usk_test,data set premium and defect only/data set/test/premium/1770.jpg,premium,defect,0.2107,0.461,False
+usk_test,data set premium and defect only/data set/test/premium/1771.jpg,premium,premium,0.9756,0.488,False
+usk_test,data set premium and defect only/data set/test/premium/1772.jpg,premium,premium,0.9978,0.433,False
+usk_test,data set premium and defect only/data set/test/premium/1773.jpg,premium,premium,0.999,0.595,False
+usk_test,data set premium and defect only/data set/test/premium/1774.jpg,premium,premium,0.9994,0.67,False
+usk_test,data set premium and defect only/data set/test/premium/1775.jpg,premium,premium,0.9991,0.418,False
+usk_test,data set premium and defect only/data set/test/premium/1776.jpg,premium,premium,0.9981,0.383,False
+usk_test,data set premium and defect only/data set/test/premium/1777.jpg,premium,premium,0.9932,0.542,False
+usk_test,data set premium and defect only/data set/test/premium/1778.jpg,premium,premium,0.9508,1.146,True
+usk_test,data set premium and defect only/data set/test/premium/1779.jpg,premium,premium,0.5062,0.628,False
+usk_test,data set premium and defect only/data set/test/premium/1780.jpg,premium,premium,0.9757,0.532,False
+usk_test,data set premium and defect only/data set/test/premium/1781.jpg,premium,premium,0.9942,0.706,False
+usk_test,data set premium and defect only/data set/test/premium/1782.jpg,premium,premium,0.9449,0.401,False
+usk_test,data set premium and defect only/data set/test/premium/1783.jpg,premium,premium,0.7081,0.604,False
+usk_test,data set premium and defect only/data set/test/premium/1784.jpg,premium,premium,0.5995,0.345,False
+usk_test,data set premium and defect only/data set/test/premium/1785.jpg,premium,premium,0.8083,1.304,True
+usk_test,data set premium and defect only/data set/test/premium/1786.jpg,premium,premium,0.9349,0.479,False
+usk_test,data set premium and defect only/data set/test/premium/1787.jpg,premium,premium,0.9775,0.638,False
+usk_test,data set premium and defect only/data set/test/premium/1788.jpg,premium,premium,0.8121,0.552,False
+usk_test,data set premium and defect only/data set/test/premium/1789.jpg,premium,premium,0.9147,0.461,False
+usk_test,data set premium and defect only/data set/test/premium/1790.jpg,premium,premium,0.7563,0.737,False
+usk_test,data set premium and defect only/data set/test/premium/1791.jpg,premium,premium,0.5135,0.58,False
+usk_test,data set premium and defect only/data set/test/premium/1792.jpg,premium,premium,0.902,0.471,False
+usk_test,data set premium and defect only/data set/test/premium/1793.jpg,premium,premium,0.6826,0.615,False
+usk_test,data set premium and defect only/data set/test/premium/1794.jpg,premium,premium,0.9505,0.478,False
+usk_test,data set premium and defect only/data set/test/premium/1795.jpg,premium,premium,0.9814,0.472,False
+usk_test,data set premium and defect only/data set/test/premium/1796.jpg,premium,premium,0.9934,0.59,False
+usk_test,data set premium and defect only/data set/test/premium/1797.jpg,premium,premium,0.991,0.603,False
+usk_test,data set premium and defect only/data set/test/premium/1798.jpg,premium,premium,0.9946,0.85,False
+usk_test,data set premium and defect only/data set/test/premium/1799.jpg,premium,premium,0.5004,0.571,False
+usk_test,data set premium and defect only/data set/test/premium/1800.jpg,premium,premium,0.8037,0.713,False
+usk_test,data set premium and defect only/data set/test/premium/1801.jpg,premium,premium,0.8395,0.782,False
+usk_test,data set premium and defect only/data set/test/premium/1802.jpg,premium,premium,0.9892,0.648,False
+usk_test,data set premium and defect only/data set/test/premium/1803.jpg,premium,premium,0.9584,0.682,False
+usk_test,data set premium and defect only/data set/test/premium/1804.jpg,premium,defect,0.3832,0.519,False
+usk_test,data set premium and defect only/data set/test/premium/1805.jpg,premium,premium,0.9847,0.336,False
+usk_test,data set premium and defect only/data set/test/premium/1806.jpg,premium,premium,0.9819,0.275,False
+usk_test,data set premium and defect only/data set/test/premium/1807.jpg,premium,defect,0.3226,0.72,False
+usk_test,data set premium and defect only/data set/test/premium/1808.jpg,premium,premium,0.9726,0.835,False
+usk_test,data set premium and defect only/data set/test/premium/1809.jpg,premium,premium,0.9963,0.464,False
+usk_test,data set premium and defect only/data set/test/premium/1810.jpg,premium,premium,0.9619,0.799,False
+usk_test,data set premium and defect only/data set/test/premium/1811.jpg,premium,premium,0.8133,0.608,False
+usk_test,data set premium and defect only/data set/test/premium/1812.jpg,premium,premium,0.8708,0.795,False
+usk_test,data set premium and defect only/data set/test/premium/1813.jpg,premium,premium,0.9849,0.475,False
+usk_test,data set premium and defect only/data set/test/premium/1814.jpg,premium,premium,0.9917,0.682,False
+usk_test,data set premium and defect only/data set/test/premium/1815.jpg,premium,premium,0.9636,0.504,False
+usk_test,data set premium and defect only/data set/test/premium/1816.jpg,premium,premium,0.7082,0.541,False
+usk_test,data set premium and defect only/data set/test/premium/1817.jpg,premium,premium,0.9605,0.518,False
+usk_test,data set premium and defect only/data set/test/premium/1818.jpg,premium,premium,0.9899,0.611,False
+usk_test,data set premium and defect only/data set/test/premium/1819.jpg,premium,premium,0.9928,0.616,False
+usk_test,data set premium and defect only/data set/test/premium/1820.jpg,premium,premium,0.995,0.472,False
+usk_test,data set premium and defect only/data set/test/premium/1821.jpg,premium,premium,0.9951,0.344,False
+usk_test,data set premium and defect only/data set/test/premium/1822.jpg,premium,premium,0.8816,0.492,False
+usk_test,data set premium and defect only/data set/test/premium/1823.jpg,premium,premium,0.9975,0.356,False
+usk_test,data set premium and defect only/data set/test/premium/1824.jpg,premium,defect,0.013,0.644,False
+usk_test,data set premium and defect only/data set/test/premium/1825.jpg,premium,premium,0.9921,0.406,False
+usk_test,data set premium and defect only/data set/test/premium/1826.jpg,premium,premium,0.9915,0.441,False
+usk_test,data set premium and defect only/data set/test/premium/1827.jpg,premium,premium,0.9883,0.804,False
+usk_test,data set premium and defect only/data set/test/premium/1828.jpg,premium,premium,0.9955,0.399,False
+usk_test,data set premium and defect only/data set/test/premium/1829.jpg,premium,premium,0.9827,0.704,False
+usk_test,data set premium and defect only/data set/test/premium/1830.jpg,premium,premium,0.9969,0.905,False
+usk_test,data set premium and defect only/data set/test/premium/1831.jpg,premium,premium,0.8638,1.045,True
+usk_test,data set premium and defect only/data set/test/premium/1832.jpg,premium,premium,0.9923,0.463,False
+usk_test,data set premium and defect only/data set/test/premium/1833.jpg,premium,premium,0.9909,0.575,False
+usk_test,data set premium and defect only/data set/test/premium/1834.jpg,premium,premium,0.988,0.734,False
+usk_test,data set premium and defect only/data set/test/premium/1835.jpg,premium,premium,0.9906,0.398,False
+usk_test,data set premium and defect only/data set/test/premium/1836.jpg,premium,premium,0.9604,0.686,False
+usk_test,data set premium and defect only/data set/test/premium/1837.jpg,premium,premium,0.9031,0.648,False
+usk_test,data set premium and defect only/data set/test/premium/1838.jpg,premium,premium,0.7255,0.53,False
+usk_test,data set premium and defect only/data set/test/premium/1839.jpg,premium,defect,0.3621,0.644,False
+usk_test,data set premium and defect only/data set/test/premium/1840.jpg,premium,premium,0.9094,0.627,False
+usk_test,data set premium and defect only/data set/test/premium/1841.jpg,premium,premium,0.9872,0.662,False
+usk_test,data set premium and defect only/data set/test/premium/1842.jpg,premium,defect,0.1197,0.566,False
+usk_test,data set premium and defect only/data set/test/premium/1843.jpg,premium,premium,0.9617,0.554,False
+usk_test,data set premium and defect only/data set/test/premium/1844.jpg,premium,premium,0.8901,0.579,False
+usk_test,data set premium and defect only/data set/test/premium/1845.jpg,premium,premium,0.997,0.701,False
+usk_test,data set premium and defect only/data set/test/premium/1846.jpg,premium,premium,0.6564,0.746,False
+usk_test,data set premium and defect only/data set/test/premium/1847.jpg,premium,premium,0.8411,0.332,False
+usk_test,data set premium and defect only/data set/test/premium/1848.jpg,premium,defect,0.2113,0.631,False
+usk_test,data set premium and defect only/data set/test/premium/1849.jpg,premium,premium,0.7388,0.421,False
+usk_test,data set premium and defect only/data set/test/premium/1850.jpg,premium,premium,0.9581,0.406,False
+usk_test,data set premium and defect only/data set/test/premium/1851.jpg,premium,defect,0.497,0.614,False
+usk_test,data set premium and defect only/data set/test/premium/1852.jpg,premium,premium,0.8005,0.464,False
+usk_test,data set premium and defect only/data set/test/premium/1853.jpg,premium,premium,0.9895,0.451,False
+usk_test,data set premium and defect only/data set/test/premium/1854.jpg,premium,premium,0.7893,0.487,False
+usk_test,data set premium and defect only/data set/test/premium/1855.jpg,premium,premium,0.9552,0.467,False
+usk_test,data set premium and defect only/data set/test/premium/1856.jpg,premium,premium,0.9985,0.795,False
+usk_test,data set premium and defect only/data set/test/premium/1857.jpg,premium,premium,0.9618,0.527,False
+usk_test,data set premium and defect only/data set/test/premium/1858.jpg,premium,premium,0.9791,0.378,False
+usk_test,data set premium and defect only/data set/test/premium/1859.jpg,premium,premium,0.7563,0.583,False
+usk_test,data set premium and defect only/data set/test/premium/1860.jpg,premium,premium,0.7075,0.42,False
+usk_test,data set premium and defect only/data set/test/premium/1861.jpg,premium,premium,0.9826,0.41,False
+usk_test,data set premium and defect only/data set/test/premium/1862.jpg,premium,premium,0.9885,0.571,False
+usk_test,data set premium and defect only/data set/test/premium/1863.jpg,premium,premium,0.989,0.525,False
+usk_test,data set premium and defect only/data set/test/premium/1864.jpg,premium,premium,0.9708,0.644,False
+usk_test,data set premium and defect only/data set/test/premium/1865.jpg,premium,premium,0.9895,0.437,False
+usk_test,data set premium and defect only/data set/test/premium/1866.jpg,premium,premium,0.983,0.338,False
+usk_test,data set premium and defect only/data set/test/premium/1867.jpg,premium,premium,0.9939,0.448,False
+usk_test,data set premium and defect only/data set/test/premium/1868.jpg,premium,premium,0.7301,0.384,False
+usk_test,data set premium and defect only/data set/test/premium/1869.jpg,premium,premium,0.8642,0.61,False
+usk_test,data set premium and defect only/data set/test/premium/1870.jpg,premium,premium,0.9836,0.267,False
+usk_test,data set premium and defect only/data set/test/premium/1871.jpg,premium,premium,0.9873,0.321,False
+usk_test,data set premium and defect only/data set/test/premium/1872.jpg,premium,premium,0.9777,0.72,False
+usk_test,data set premium and defect only/data set/test/premium/1873.jpg,premium,premium,0.9988,0.588,False
+usk_test,data set premium and defect only/data set/test/premium/1874.jpg,premium,premium,0.9241,0.626,False
+usk_test,data set premium and defect only/data set/test/premium/1875.jpg,premium,premium,0.9916,0.628,False
+usk_test,data set premium and defect only/data set/test/premium/1876.jpg,premium,defect,0.4158,0.644,False
+usk_test,data set premium and defect only/data set/test/premium/1877.jpg,premium,premium,0.9233,0.588,False
+usk_test,data set premium and defect only/data set/test/premium/1878.jpg,premium,premium,0.9985,0.732,False
+usk_test,data set premium and defect only/data set/test/premium/1879.jpg,premium,premium,0.9914,0.678,False
+usk_test,data set premium and defect only/data set/test/premium/1880.jpg,premium,premium,0.6169,0.567,False
+usk_test,data set premium and defect only/data set/test/premium/1881.jpg,premium,premium,0.9524,0.823,False
+usk_test,data set premium and defect only/data set/test/premium/1882.jpg,premium,premium,0.9304,0.448,False
+usk_test,data set premium and defect only/data set/test/premium/1883.jpg,premium,premium,0.9867,0.317,False
+usk_test,data set premium and defect only/data set/test/premium/1884.jpg,premium,premium,0.9993,0.67,False
+usk_test,data set premium and defect only/data set/test/premium/1885.jpg,premium,premium,0.9977,0.789,False
+usk_test,data set premium and defect only/data set/test/premium/1886.jpg,premium,premium,0.9437,0.858,False
+usk_test,data set premium and defect only/data set/test/premium/1887.jpg,premium,premium,0.9834,0.53,False
+usk_test,data set premium and defect only/data set/test/premium/1888.jpg,premium,premium,0.5009,1.073,True
+usk_test,data set premium and defect only/data set/test/premium/1889.jpg,premium,premium,0.9448,0.886,False
+usk_test,data set premium and defect only/data set/test/premium/1890.jpg,premium,premium,0.9995,0.44,False
+usk_test,data set premium and defect only/data set/test/premium/1891.jpg,premium,premium,0.9624,0.581,False
+usk_test,data set premium and defect only/data set/test/premium/1892.jpg,premium,premium,0.9792,0.595,False
+usk_test,data set premium and defect only/data set/test/premium/1893.jpg,premium,premium,0.9979,1.166,True
+usk_test,data set premium and defect only/data set/test/premium/1894.jpg,premium,premium,0.9717,0.803,False
+usk_test,data set premium and defect only/data set/test/premium/1895.jpg,premium,premium,0.8822,0.759,False
+usk_test,data set premium and defect only/data set/test/premium/1896.jpg,premium,premium,0.9187,0.619,False
+usk_test,data set premium and defect only/data set/test/premium/1897.jpg,premium,premium,0.7022,0.856,False
+usk_test,data set premium and defect only/data set/test/premium/1898.jpg,premium,premium,0.9721,0.891,False
+usk_test,data set premium and defect only/data set/test/premium/1899.jpg,premium,premium,0.9897,0.924,False
+usk_test,data set premium and defect only/data set/test/premium/1900.jpg,premium,defect,0.2154,1.204,True
+usk_test,data set premium and defect only/data set/test/premium/1901.jpg,premium,premium,0.8462,0.676,False
+usk_test,data set premium and defect only/data set/test/premium/1902.jpg,premium,premium,0.9932,0.828,False
+usk_test,data set premium and defect only/data set/test/premium/1903.jpg,premium,premium,0.9291,0.579,False
+usk_test,data set premium and defect only/data set/test/premium/1904.jpg,premium,premium,0.8783,1.294,True
+usk_test,data set premium and defect only/data set/test/premium/1905.jpg,premium,premium,0.848,1.038,True
+usk_test,data set premium and defect only/data set/test/premium/1906.jpg,premium,premium,0.996,0.519,False
+usk_test,data set premium and defect only/data set/test/premium/1907.jpg,premium,premium,0.8748,0.673,False
+usk_test,data set premium and defect only/data set/test/premium/1908.jpg,premium,premium,0.9279,0.542,False
+usk_test,data set premium and defect only/data set/test/premium/1909.jpg,premium,premium,0.926,0.908,False
+usk_test,data set premium and defect only/data set/test/premium/1910.jpg,premium,premium,0.9194,0.647,False
+usk_test,data set premium and defect only/data set/test/premium/1911.jpg,premium,premium,0.9923,0.47,False
+usk_test,data set premium and defect only/data set/test/premium/1912.jpg,premium,premium,0.7229,0.882,False
+usk_test,data set premium and defect only/data set/test/premium/1913.jpg,premium,premium,0.9896,0.697,False
+usk_test,data set premium and defect only/data set/test/premium/1914.jpg,premium,premium,0.9627,0.669,False
+usk_test,data set premium and defect only/data set/test/premium/1915.jpg,premium,premium,0.9528,0.581,False
+usk_test,data set premium and defect only/data set/test/premium/1916.jpg,premium,premium,0.9599,0.674,False
+usk_test,data set premium and defect only/data set/test/premium/1917.jpg,premium,premium,0.9817,0.806,False
+usk_test,data set premium and defect only/data set/test/premium/1918.jpg,premium,premium,0.7153,0.785,False
+usk_test,data set premium and defect only/data set/test/premium/1919.jpg,premium,premium,0.986,0.781,False
+usk_test,data set premium and defect only/data set/test/premium/1920.jpg,premium,premium,0.7492,0.802,False
+usk_test,data set premium and defect only/data set/test/premium/1921.jpg,premium,premium,0.9862,1.166,True
+usk_test,data set premium and defect only/data set/test/premium/1922.jpg,premium,premium,0.9042,0.845,False
+usk_test,data set premium and defect only/data set/test/premium/1923.jpg,premium,premium,0.7282,0.605,False
+usk_test,data set premium and defect only/data set/test/premium/1924.jpg,premium,premium,0.9388,0.942,False
+usk_test,data set premium and defect only/data set/test/premium/1925.jpg,premium,premium,0.9422,0.832,False
+usk_test,data set premium and defect only/data set/test/premium/1926.jpg,premium,premium,0.9575,0.521,False
+usk_test,data set premium and defect only/data set/test/premium/1927.jpg,premium,defect,0.1095,0.524,False
+usk_test,data set premium and defect only/data set/test/premium/1928.jpg,premium,premium,0.6084,0.966,False
+usk_test,data set premium and defect only/data set/test/premium/1929.jpg,premium,premium,0.9703,0.608,False
+usk_test,data set premium and defect only/data set/test/premium/1930.jpg,premium,premium,0.9802,0.513,False
+usk_test,data set premium and defect only/data set/test/premium/1931.jpg,premium,premium,0.979,0.666,False
+usk_test,data set premium and defect only/data set/test/premium/1932.jpg,premium,premium,0.9594,0.718,False
+usk_test,data set premium and defect only/data set/test/premium/1933.jpg,premium,premium,0.9936,0.806,False
+usk_test,data set premium and defect only/data set/test/premium/1934.jpg,premium,premium,0.9949,0.592,False
+usk_test,data set premium and defect only/data set/test/premium/1935.jpg,premium,premium,0.9935,0.874,False
+usk_test,data set premium and defect only/data set/test/premium/1936.jpg,premium,premium,0.8462,0.69,False
+usk_test,data set premium and defect only/data set/test/premium/1937.jpg,premium,premium,0.9815,0.997,False
+usk_test,data set premium and defect only/data set/test/premium/1938.jpg,premium,premium,0.9638,0.949,False
+usk_test,data set premium and defect only/data set/test/premium/1939.jpg,premium,premium,0.5503,0.727,False
+usk_test,data set premium and defect only/data set/test/premium/1940.jpg,premium,premium,0.9794,0.612,False
+usk_test,data set premium and defect only/data set/test/premium/1941.jpg,premium,premium,0.991,0.796,False
+usk_test,data set premium and defect only/data set/test/premium/1942.jpg,premium,premium,0.9969,0.792,False
+usk_test,data set premium and defect only/data set/test/premium/1943.jpg,premium,premium,0.9969,1.48,True
+usk_test,data set premium and defect only/data set/test/premium/1944.jpg,premium,premium,0.9861,0.788,False
+usk_test,data set premium and defect only/data set/test/premium/1945.jpg,premium,premium,0.9865,0.721,False
+usk_test,data set premium and defect only/data set/test/premium/1946.jpg,premium,premium,0.7855,0.846,False
+usk_test,data set premium and defect only/data set/test/premium/1947.jpg,premium,premium,0.966,0.515,False
+usk_test,data set premium and defect only/data set/test/premium/1948.jpg,premium,premium,0.9212,0.563,False
+usk_test,data set premium and defect only/data set/test/premium/1949.jpg,premium,premium,0.986,0.547,False
+usk_test,data set premium and defect only/data set/test/premium/1950.jpg,premium,premium,0.8343,0.786,False
+usk_test,data set premium and defect only/data set/test/premium/1951.jpg,premium,premium,0.8795,0.518,False
+usk_test,data set premium and defect only/data set/test/premium/1952.jpg,premium,premium,0.993,1.126,True
+usk_test,data set premium and defect only/data set/test/premium/1953.jpg,premium,premium,0.98,0.661,False
+usk_test,data set premium and defect only/data set/test/premium/1954.jpg,premium,premium,0.8856,0.604,False
+usk_test,data set premium and defect only/data set/test/premium/1955.jpg,premium,premium,0.7469,0.469,False
+usk_test,data set premium and defect only/data set/test/premium/1956.jpg,premium,premium,0.9982,0.864,False
+usk_test,data set premium and defect only/data set/test/premium/1957.jpg,premium,premium,0.9911,0.752,False
+usk_test,data set premium and defect only/data set/test/premium/1958.jpg,premium,premium,0.6291,0.48,False
+usk_test,data set premium and defect only/data set/test/premium/1959.jpg,premium,defect,0.2062,0.778,False
+usk_test,data set premium and defect only/data set/test/premium/1960.jpg,premium,defect,0.2821,0.506,False
+usk_test,data set premium and defect only/data set/test/premium/1961.jpg,premium,premium,0.9975,0.376,False
+usk_test,data set premium and defect only/data set/test/premium/1962.jpg,premium,premium,0.7237,0.725,False
+usk_test,data set premium and defect only/data set/test/premium/1963.jpg,premium,premium,0.7074,0.712,False
+usk_test,data set premium and defect only/data set/test/premium/1964.jpg,premium,premium,0.8739,0.505,False
+usk_test,data set premium and defect only/data set/test/premium/1965.jpg,premium,premium,0.9785,0.604,False
+usk_test,data set premium and defect only/data set/test/premium/1966.jpg,premium,premium,0.9644,0.725,False
+usk_test,data set premium and defect only/data set/test/premium/1967.jpg,premium,premium,0.9957,0.633,False
+usk_test,data set premium and defect only/data set/test/premium/1968.jpg,premium,premium,0.9413,0.453,False
+usk_test,data set premium and defect only/data set/test/premium/1969.jpg,premium,premium,0.8539,0.415,False
+usk_test,data set premium and defect only/data set/test/premium/1970.jpg,premium,premium,0.6688,0.72,False
+usk_test,data set premium and defect only/data set/test/premium/1971.jpg,premium,premium,0.7786,0.558,False
+usk_test,data set premium and defect only/data set/test/premium/1972.jpg,premium,premium,0.9336,0.521,False
+usk_test,data set premium and defect only/data set/test/premium/1973.jpg,premium,premium,0.9307,0.537,False
+usk_test,data set premium and defect only/data set/test/premium/1974.jpg,premium,premium,0.7183,0.486,False
+usk_test,data set premium and defect only/data set/test/premium/1975.jpg,premium,premium,0.8859,0.633,False
+usk_test,data set premium and defect only/data set/test/premium/1976.jpg,premium,premium,0.7832,0.726,False
+usk_test,data set premium and defect only/data set/test/premium/1977.jpg,premium,premium,0.9611,0.656,False
+usk_test,data set premium and defect only/data set/test/premium/1978.jpg,premium,premium,0.9993,0.364,False
+usk_test,data set premium and defect only/data set/test/premium/1979.jpg,premium,premium,0.9785,0.386,False
+usk_test,data set premium and defect only/data set/test/premium/1980.jpg,premium,defect,0.1895,0.423,False
+usk_test,data set premium and defect only/data set/test/premium/1981.jpg,premium,premium,0.9741,0.391,False
+usk_test,data set premium and defect only/data set/test/premium/1982.jpg,premium,premium,0.7022,0.482,False
+usk_test,data set premium and defect only/data set/test/premium/1983.jpg,premium,premium,0.6524,0.717,False
+usk_test,data set premium and defect only/data set/test/premium/1984.jpg,premium,premium,0.9357,0.533,False
+usk_test,data set premium and defect only/data set/test/premium/1985.jpg,premium,premium,0.9596,0.688,False
+usk_test,data set premium and defect only/data set/test/premium/1986.jpg,premium,premium,0.913,0.49,False
+usk_test,data set premium and defect only/data set/test/premium/1987.jpg,premium,premium,0.9626,0.643,False
+usk_test,data set premium and defect only/data set/test/premium/1988.jpg,premium,premium,0.9305,0.536,False
+usk_test,data set premium and defect only/data set/test/premium/1989.jpg,premium,premium,0.9097,0.675,False
+usk_test,data set premium and defect only/data set/test/premium/1990.jpg,premium,premium,0.9945,0.576,False
+usk_test,data set premium and defect only/data set/test/premium/1991.jpg,premium,premium,0.8298,0.586,False
+usk_test,data set premium and defect only/data set/test/premium/1992.jpg,premium,premium,0.9695,0.48,False
+usk_test,data set premium and defect only/data set/test/premium/1993.jpg,premium,premium,0.9886,0.544,False
+usk_test,data set premium and defect only/data set/test/premium/1994.jpg,premium,premium,0.9926,0.585,False
+usk_test,data set premium and defect only/data set/test/premium/1995.jpg,premium,premium,0.9916,0.755,False
+usk_test,data set premium and defect only/data set/test/premium/1996.jpg,premium,premium,0.9979,0.555,False
+usk_test,data set premium and defect only/data set/test/premium/1997.jpg,premium,premium,0.9851,0.3,False
+usk_test,data set premium and defect only/data set/test/premium/1998.jpg,premium,premium,0.9827,0.432,False
+usk_test,data set premium and defect only/data set/test/premium/1999.jpg,premium,premium,0.9937,0.438,False
+usk_test,data set premium and defect only/data set/test/defect/1600.jpg,defect,defect,0.2439,0.468,False
+usk_test,data set premium and defect only/data set/test/defect/1601.jpg,defect,defect,0.0932,0.717,False
+usk_test,data set premium and defect only/data set/test/defect/1602.jpg,defect,defect,0.3629,0.712,False
+usk_test,data set premium and defect only/data set/test/defect/1603.jpg,defect,defect,0.0002,0.84,False
+usk_test,data set premium and defect only/data set/test/defect/1604.jpg,defect,defect,0.3028,0.669,False
+usk_test,data set premium and defect only/data set/test/defect/1605.jpg,defect,defect,0.0029,0.765,False
+usk_test,data set premium and defect only/data set/test/defect/1606.jpg,defect,defect,0.0982,0.896,False
+usk_test,data set premium and defect only/data set/test/defect/1607.jpg,defect,defect,0.0002,0.712,False
+usk_test,data set premium and defect only/data set/test/defect/1608.jpg,defect,defect,0.0033,0.592,False
+usk_test,data set premium and defect only/data set/test/defect/1609.jpg,defect,defect,0.4175,0.638,False
+usk_test,data set premium and defect only/data set/test/defect/1610.jpg,defect,defect,0.1718,0.625,False
+usk_test,data set premium and defect only/data set/test/defect/1611.jpg,defect,premium,0.7141,0.397,False
+usk_test,data set premium and defect only/data set/test/defect/1612.jpg,defect,defect,0.3604,0.69,False
+usk_test,data set premium and defect only/data set/test/defect/1613.jpg,defect,defect,0.008,0.888,False
+usk_test,data set premium and defect only/data set/test/defect/1614.jpg,defect,defect,0.0419,0.545,False
+usk_test,data set premium and defect only/data set/test/defect/1615.jpg,defect,defect,0.0531,0.545,False
+usk_test,data set premium and defect only/data set/test/defect/1616.jpg,defect,defect,0.0851,0.616,False
+usk_test,data set premium and defect only/data set/test/defect/1617.jpg,defect,defect,0.0299,0.613,False
+usk_test,data set premium and defect only/data set/test/defect/1618.jpg,defect,defect,0.0626,1.072,True
+usk_test,data set premium and defect only/data set/test/defect/1619.jpg,defect,defect,0.045,0.825,False
+usk_test,data set premium and defect only/data set/test/defect/1620.jpg,defect,defect,0.0023,0.681,False
+usk_test,data set premium and defect only/data set/test/defect/1621.jpg,defect,premium,0.7312,0.715,False
+usk_test,data set premium and defect only/data set/test/defect/1622.jpg,defect,defect,0.0027,0.631,False
+usk_test,data set premium and defect only/data set/test/defect/1623.jpg,defect,defect,0.0727,0.594,False
+usk_test,data set premium and defect only/data set/test/defect/1624.jpg,defect,defect,0.4715,0.664,False
+usk_test,data set premium and defect only/data set/test/defect/1625.jpg,defect,defect,0.0555,0.656,False
+usk_test,data set premium and defect only/data set/test/defect/1626.jpg,defect,defect,0.1209,0.786,False
+usk_test,data set premium and defect only/data set/test/defect/1627.jpg,defect,defect,0.1172,0.618,False
+usk_test,data set premium and defect only/data set/test/defect/1628.jpg,defect,defect,0.1818,0.806,False
+usk_test,data set premium and defect only/data set/test/defect/1629.jpg,defect,defect,0.048,0.635,False
+usk_test,data set premium and defect only/data set/test/defect/1630.jpg,defect,defect,0.0217,0.58,False
+usk_test,data set premium and defect only/data set/test/defect/1631.jpg,defect,defect,0.1584,0.607,False
+usk_test,data set premium and defect only/data set/test/defect/1632.jpg,defect,defect,0.1607,0.736,False
+usk_test,data set premium and defect only/data set/test/defect/1633.jpg,defect,defect,0.1056,1.085,True
+usk_test,data set premium and defect only/data set/test/defect/1634.jpg,defect,defect,0.0003,0.69,False
+usk_test,data set premium and defect only/data set/test/defect/1635.jpg,defect,premium,0.9429,0.671,False
+usk_test,data set premium and defect only/data set/test/defect/1636.jpg,defect,defect,0.0068,0.767,False
+usk_test,data set premium and defect only/data set/test/defect/1637.jpg,defect,defect,0.0491,0.853,False
+usk_test,data set premium and defect only/data set/test/defect/1638.jpg,defect,defect,0.0533,0.532,False
+usk_test,data set premium and defect only/data set/test/defect/1639.jpg,defect,defect,0.0996,0.666,False
+usk_test,data set premium and defect only/data set/test/defect/1640.jpg,defect,defect,0.0065,0.852,False
+usk_test,data set premium and defect only/data set/test/defect/1641.jpg,defect,defect,0.2606,0.89,False
+usk_test,data set premium and defect only/data set/test/defect/1642.jpg,defect,defect,0.0004,0.525,False
+usk_test,data set premium and defect only/data set/test/defect/1643.jpg,defect,premium,0.9279,0.699,False
+usk_test,data set premium and defect only/data set/test/defect/1644.jpg,defect,defect,0.4327,0.707,False
+usk_test,data set premium and defect only/data set/test/defect/1645.jpg,defect,defect,0.0001,0.63,False
+usk_test,data set premium and defect only/data set/test/defect/1646.jpg,defect,defect,0.1065,0.693,False
+usk_test,data set premium and defect only/data set/test/defect/1647.jpg,defect,premium,0.6171,0.668,False
+usk_test,data set premium and defect only/data set/test/defect/1648.jpg,defect,defect,0.0343,0.795,False
+usk_test,data set premium and defect only/data set/test/defect/1649.jpg,defect,defect,0.051,0.648,False
+usk_test,data set premium and defect only/data set/test/defect/1650.jpg,defect,premium,0.9865,0.912,False
+usk_test,data set premium and defect only/data set/test/defect/1651.jpg,defect,defect,0.0926,0.563,False
+usk_test,data set premium and defect only/data set/test/defect/1652.jpg,defect,premium,0.677,0.986,False
+usk_test,data set premium and defect only/data set/test/defect/1653.jpg,defect,defect,0.0007,0.632,False
+usk_test,data set premium and defect only/data set/test/defect/1654.jpg,defect,defect,0.2077,0.851,False
+usk_test,data set premium and defect only/data set/test/defect/1655.jpg,defect,defect,0.3295,0.546,False
+usk_test,data set premium and defect only/data set/test/defect/1656.jpg,defect,defect,0.001,0.637,False
+usk_test,data set premium and defect only/data set/test/defect/1657.jpg,defect,defect,0.4391,0.738,False
+usk_test,data set premium and defect only/data set/test/defect/1658.jpg,defect,defect,0.0001,0.873,False
+usk_test,data set premium and defect only/data set/test/defect/1659.jpg,defect,defect,0.0449,0.775,False
+usk_test,data set premium and defect only/data set/test/defect/1660.jpg,defect,defect,0.0079,0.587,False
+usk_test,data set premium and defect only/data set/test/defect/1661.jpg,defect,defect,0.4348,0.714,False
+usk_test,data set premium and defect only/data set/test/defect/1662.jpg,defect,defect,0.0535,0.799,False
+usk_test,data set premium and defect only/data set/test/defect/1663.jpg,defect,defect,0.0421,0.615,False
+usk_test,data set premium and defect only/data set/test/defect/1664.jpg,defect,defect,0.0001,0.772,False
+usk_test,data set premium and defect only/data set/test/defect/1665.jpg,defect,defect,0.0727,0.953,False
+usk_test,data set premium and defect only/data set/test/defect/1666.jpg,defect,premium,0.757,0.977,False
+usk_test,data set premium and defect only/data set/test/defect/1667.jpg,defect,defect,0.0557,0.824,False
+usk_test,data set premium and defect only/data set/test/defect/1668.jpg,defect,defect,0.0015,0.679,False
+usk_test,data set premium and defect only/data set/test/defect/1669.jpg,defect,defect,0.0027,0.563,False
+usk_test,data set premium and defect only/data set/test/defect/1670.jpg,defect,premium,0.5187,0.886,False
+usk_test,data set premium and defect only/data set/test/defect/1671.jpg,defect,defect,0.0021,0.876,False
+usk_test,data set premium and defect only/data set/test/defect/1672.jpg,defect,defect,0.021,1.019,True
+usk_test,data set premium and defect only/data set/test/defect/1673.jpg,defect,premium,0.5149,0.7,False
+usk_test,data set premium and defect only/data set/test/defect/1674.jpg,defect,defect,0.0009,0.735,False
+usk_test,data set premium and defect only/data set/test/defect/1675.jpg,defect,defect,0.0165,0.978,False
+usk_test,data set premium and defect only/data set/test/defect/1676.jpg,defect,defect,0.1153,0.63,False
+usk_test,data set premium and defect only/data set/test/defect/1677.jpg,defect,defect,0.0467,0.598,False
+usk_test,data set premium and defect only/data set/test/defect/1678.jpg,defect,defect,0.0939,0.638,False
+usk_test,data set premium and defect only/data set/test/defect/1679.jpg,defect,defect,0.1285,0.652,False
+usk_test,data set premium and defect only/data set/test/defect/1680.jpg,defect,defect,0.0257,0.633,False
+usk_test,data set premium and defect only/data set/test/defect/1681.jpg,defect,premium,0.9182,0.627,False
+usk_test,data set premium and defect only/data set/test/defect/1682.jpg,defect,defect,0.0315,0.448,False
+usk_test,data set premium and defect only/data set/test/defect/1683.jpg,defect,defect,0.1572,0.663,False
+usk_test,data set premium and defect only/data set/test/defect/1684.jpg,defect,defect,0.0191,0.603,False
+usk_test,data set premium and defect only/data set/test/defect/1685.jpg,defect,premium,0.8644,0.626,False
+usk_test,data set premium and defect only/data set/test/defect/1686.jpg,defect,defect,0.0004,0.662,False
+usk_test,data set premium and defect only/data set/test/defect/1687.jpg,defect,defect,0.0008,0.787,False
+usk_test,data set premium and defect only/data set/test/defect/1688.jpg,defect,defect,0.0049,0.842,False
+usk_test,data set premium and defect only/data set/test/defect/1689.jpg,defect,defect,0.1457,0.959,False
+usk_test,data set premium and defect only/data set/test/defect/1690.jpg,defect,defect,0.0012,0.512,False
+usk_test,data set premium and defect only/data set/test/defect/1691.jpg,defect,defect,0.016,0.608,False
+usk_test,data set premium and defect only/data set/test/defect/1692.jpg,defect,defect,0.002,1.02,True
+usk_test,data set premium and defect only/data set/test/defect/1693.jpg,defect,defect,0.0018,0.532,False
+usk_test,data set premium and defect only/data set/test/defect/1694.jpg,defect,defect,0.0101,0.585,False
+usk_test,data set premium and defect only/data set/test/defect/1695.jpg,defect,defect,0.007,0.566,False
+usk_test,data set premium and defect only/data set/test/defect/1696.jpg,defect,defect,0.0003,0.695,False
+usk_test,data set premium and defect only/data set/test/defect/1697.jpg,defect,premium,0.6496,0.575,False
+usk_test,data set premium and defect only/data set/test/defect/1698.jpg,defect,defect,0.0123,0.733,False
+usk_test,data set premium and defect only/data set/test/defect/1699.jpg,defect,premium,0.7021,0.865,False
+usk_test,data set premium and defect only/data set/test/defect/1700.jpg,defect,defect,0.0648,0.602,False
+usk_test,data set premium and defect only/data set/test/defect/1701.jpg,defect,premium,0.5989,0.617,False
+usk_test,data set premium and defect only/data set/test/defect/1702.jpg,defect,premium,0.6052,0.721,False
+usk_test,data set premium and defect only/data set/test/defect/1703.jpg,defect,defect,0.0,0.584,False
+usk_test,data set premium and defect only/data set/test/defect/1704.jpg,defect,defect,0.0709,0.669,False
+usk_test,data set premium and defect only/data set/test/defect/1705.jpg,defect,defect,0.012,0.944,False
+usk_test,data set premium and defect only/data set/test/defect/1706.jpg,defect,defect,0.3676,0.669,False
+usk_test,data set premium and defect only/data set/test/defect/1707.jpg,defect,defect,0.051,0.852,False
+usk_test,data set premium and defect only/data set/test/defect/1708.jpg,defect,defect,0.1838,0.468,False
+usk_test,data set premium and defect only/data set/test/defect/1709.jpg,defect,defect,0.0,0.764,False
+usk_test,data set premium and defect only/data set/test/defect/1710.jpg,defect,defect,0.3089,0.619,False
+usk_test,data set premium and defect only/data set/test/defect/1711.jpg,defect,defect,0.2588,0.818,False
+usk_test,data set premium and defect only/data set/test/defect/1712.jpg,defect,defect,0.2372,0.625,False
+usk_test,data set premium and defect only/data set/test/defect/1713.jpg,defect,defect,0.0358,0.595,False
+usk_test,data set premium and defect only/data set/test/defect/1714.jpg,defect,defect,0.2507,0.819,False
+usk_test,data set premium and defect only/data set/test/defect/1715.jpg,defect,defect,0.0014,0.659,False
+usk_test,data set premium and defect only/data set/test/defect/1716.jpg,defect,defect,0.0064,0.62,False
+usk_test,data set premium and defect only/data set/test/defect/1717.jpg,defect,defect,0.1739,0.59,False
+usk_test,data set premium and defect only/data set/test/defect/1718.jpg,defect,defect,0.0264,0.806,False
+usk_test,data set premium and defect only/data set/test/defect/1719.jpg,defect,defect,0.1867,0.856,False
+usk_test,data set premium and defect only/data set/test/defect/1720.jpg,defect,defect,0.0042,0.836,False
+usk_test,data set premium and defect only/data set/test/defect/1721.jpg,defect,premium,0.7815,0.679,False
+usk_test,data set premium and defect only/data set/test/defect/1722.jpg,defect,premium,0.6118,0.552,False
+usk_test,data set premium and defect only/data set/test/defect/1723.jpg,defect,premium,0.632,0.559,False
+usk_test,data set premium and defect only/data set/test/defect/1724.jpg,defect,defect,0.1456,0.451,False
+usk_test,data set premium and defect only/data set/test/defect/1725.jpg,defect,premium,0.6315,0.495,False
+usk_test,data set premium and defect only/data set/test/defect/1726.jpg,defect,defect,0.0,0.903,False
+usk_test,data set premium and defect only/data set/test/defect/1727.jpg,defect,defect,0.0007,0.702,False
+usk_test,data set premium and defect only/data set/test/defect/1728.jpg,defect,defect,0.0001,0.619,False
+usk_test,data set premium and defect only/data set/test/defect/1729.jpg,defect,defect,0.1554,0.468,False
+usk_test,data set premium and defect only/data set/test/defect/1730.jpg,defect,defect,0.1235,0.498,False
+usk_test,data set premium and defect only/data set/test/defect/1731.jpg,defect,defect,0.0254,0.504,False
+usk_test,data set premium and defect only/data set/test/defect/1732.jpg,defect,defect,0.0255,0.508,False
+usk_test,data set premium and defect only/data set/test/defect/1733.jpg,defect,defect,0.0012,0.802,False
+usk_test,data set premium and defect only/data set/test/defect/1734.jpg,defect,defect,0.2576,0.516,False
+usk_test,data set premium and defect only/data set/test/defect/1735.jpg,defect,defect,0.0002,0.917,False
+usk_test,data set premium and defect only/data set/test/defect/1736.jpg,defect,defect,0.0,0.707,False
+usk_test,data set premium and defect only/data set/test/defect/1737.jpg,defect,defect,0.0027,0.57,False
+usk_test,data set premium and defect only/data set/test/defect/1738.jpg,defect,defect,0.0382,0.639,False
+usk_test,data set premium and defect only/data set/test/defect/1739.jpg,defect,premium,0.8489,0.968,False
+usk_test,data set premium and defect only/data set/test/defect/1740.jpg,defect,premium,0.8523,0.556,False
+usk_test,data set premium and defect only/data set/test/defect/1741.jpg,defect,premium,0.8878,0.573,False
+usk_test,data set premium and defect only/data set/test/defect/1742.jpg,defect,premium,0.7113,0.665,False
+usk_test,data set premium and defect only/data set/test/defect/1743.jpg,defect,premium,0.9263,0.916,False
+usk_test,data set premium and defect only/data set/test/defect/1744.jpg,defect,premium,0.7194,0.55,False
+usk_test,data set premium and defect only/data set/test/defect/1745.jpg,defect,defect,0.0701,0.717,False
+usk_test,data set premium and defect only/data set/test/defect/1746.jpg,defect,defect,0.015,0.504,False
+usk_test,data set premium and defect only/data set/test/defect/1747.jpg,defect,defect,0.1114,0.54,False
+usk_test,data set premium and defect only/data set/test/defect/1748.jpg,defect,defect,0.0003,0.488,False
+usk_test,data set premium and defect only/data set/test/defect/1749.jpg,defect,defect,0.003,0.682,False
+usk_test,data set premium and defect only/data set/test/defect/1750.jpg,defect,defect,0.0005,0.647,False
+usk_test,data set premium and defect only/data set/test/defect/1751.jpg,defect,defect,0.0098,0.779,False
+usk_test,data set premium and defect only/data set/test/defect/1752.jpg,defect,defect,0.0358,0.472,False
+usk_test,data set premium and defect only/data set/test/defect/1753.jpg,defect,premium,0.5321,0.582,False
+usk_test,data set premium and defect only/data set/test/defect/1754.jpg,defect,defect,0.0029,0.681,False
+usk_test,data set premium and defect only/data set/test/defect/1755.jpg,defect,defect,0.0509,0.554,False
+usk_test,data set premium and defect only/data set/test/defect/1756.jpg,defect,premium,0.7107,0.683,False
+usk_test,data set premium and defect only/data set/test/defect/1757.jpg,defect,defect,0.0,0.808,False
+usk_test,data set premium and defect only/data set/test/defect/1758.jpg,defect,premium,0.6913,0.529,False
+usk_test,data set premium and defect only/data set/test/defect/1759.jpg,defect,defect,0.0002,0.629,False
+usk_test,data set premium and defect only/data set/test/defect/1760.jpg,defect,defect,0.0004,0.513,False
+usk_test,data set premium and defect only/data set/test/defect/1761.jpg,defect,premium,0.853,0.647,False
+usk_test,data set premium and defect only/data set/test/defect/1762.jpg,defect,defect,0.2798,0.505,False
+usk_test,data set premium and defect only/data set/test/defect/1763.jpg,defect,defect,0.0266,0.55,False
+usk_test,data set premium and defect only/data set/test/defect/1764.jpg,defect,defect,0.0228,0.798,False
+usk_test,data set premium and defect only/data set/test/defect/1765.jpg,defect,premium,0.6379,0.729,False
+usk_test,data set premium and defect only/data set/test/defect/1766.jpg,defect,premium,0.8521,0.566,False
+usk_test,data set premium and defect only/data set/test/defect/1767.jpg,defect,defect,0.0077,0.579,False
+usk_test,data set premium and defect only/data set/test/defect/1768.jpg,defect,defect,0.1147,0.689,False
+usk_test,data set premium and defect only/data set/test/defect/1769.jpg,defect,defect,0.0017,0.913,False
+usk_test,data set premium and defect only/data set/test/defect/1770.jpg,defect,defect,0.3535,0.687,False
+usk_test,data set premium and defect only/data set/test/defect/1771.jpg,defect,premium,0.9017,0.894,False
+usk_test,data set premium and defect only/data set/test/defect/1772.jpg,defect,defect,0.0068,0.542,False
+usk_test,data set premium and defect only/data set/test/defect/1773.jpg,defect,defect,0.0368,0.651,False
+usk_test,data set premium and defect only/data set/test/defect/1774.jpg,defect,premium,0.7799,0.482,False
+usk_test,data set premium and defect only/data set/test/defect/1775.jpg,defect,defect,0.0136,0.647,False
+usk_test,data set premium and defect only/data set/test/defect/1776.jpg,defect,defect,0.0004,0.636,False
+usk_test,data set premium and defect only/data set/test/defect/1777.jpg,defect,defect,0.0291,0.954,False
+usk_test,data set premium and defect only/data set/test/defect/1778.jpg,defect,defect,0.0086,0.742,False
+usk_test,data set premium and defect only/data set/test/defect/1779.jpg,defect,defect,0.0004,0.699,False
+usk_test,data set premium and defect only/data set/test/defect/1780.jpg,defect,defect,0.1029,0.54,False
+usk_test,data set premium and defect only/data set/test/defect/1781.jpg,defect,defect,0.1455,0.738,False
+usk_test,data set premium and defect only/data set/test/defect/1782.jpg,defect,defect,0.0,0.561,False
+usk_test,data set premium and defect only/data set/test/defect/1783.jpg,defect,defect,0.0001,0.53,False
+usk_test,data set premium and defect only/data set/test/defect/1784.jpg,defect,defect,0.0003,0.699,False
+usk_test,data set premium and defect only/data set/test/defect/1785.jpg,defect,defect,0.0155,0.669,False
+usk_test,data set premium and defect only/data set/test/defect/1786.jpg,defect,defect,0.0064,0.602,False
+usk_test,data set premium and defect only/data set/test/defect/1787.jpg,defect,defect,0.0349,0.64,False
+usk_test,data set premium and defect only/data set/test/defect/1788.jpg,defect,defect,0.0065,0.73,False
+usk_test,data set premium and defect only/data set/test/defect/1789.jpg,defect,defect,0.0005,1.382,True
+usk_test,data set premium and defect only/data set/test/defect/1790.jpg,defect,defect,0.1839,0.673,False
+usk_test,data set premium and defect only/data set/test/defect/1791.jpg,defect,defect,0.3676,0.595,False
+usk_test,data set premium and defect only/data set/test/defect/1792.jpg,defect,defect,0.0004,0.566,False
+usk_test,data set premium and defect only/data set/test/defect/1793.jpg,defect,defect,0.0004,0.617,False
+usk_test,data set premium and defect only/data set/test/defect/1794.jpg,defect,defect,0.0159,0.504,False
+usk_test,data set premium and defect only/data set/test/defect/1795.jpg,defect,defect,0.0648,0.532,False
+usk_test,data set premium and defect only/data set/test/defect/1796.jpg,defect,defect,0.1279,0.508,False
+usk_test,data set premium and defect only/data set/test/defect/1797.jpg,defect,defect,0.1381,0.633,False
+usk_test,data set premium and defect only/data set/test/defect/1798.jpg,defect,premium,0.6634,0.607,False
+usk_test,data set premium and defect only/data set/test/defect/1799.jpg,defect,defect,0.3216,0.594,False
+usk_test,data set premium and defect only/data set/test/defect/1800.jpg,defect,premium,0.5119,0.594,False
+usk_test,data set premium and defect only/data set/test/defect/1801.jpg,defect,defect,0.0164,0.639,False
+usk_test,data set premium and defect only/data set/test/defect/1802.jpg,defect,defect,0.0321,0.597,False
+usk_test,data set premium and defect only/data set/test/defect/1803.jpg,defect,defect,0.0071,0.526,False
+usk_test,data set premium and defect only/data set/test/defect/1804.jpg,defect,defect,0.0001,0.566,False
+usk_test,data set premium and defect only/data set/test/defect/1805.jpg,defect,defect,0.0353,0.802,False
+usk_test,data set premium and defect only/data set/test/defect/1806.jpg,defect,defect,0.0007,0.499,False
+usk_test,data set premium and defect only/data set/test/defect/1807.jpg,defect,defect,0.0623,0.594,False
+usk_test,data set premium and defect only/data set/test/defect/1808.jpg,defect,defect,0.0027,0.595,False
+usk_test,data set premium and defect only/data set/test/defect/1809.jpg,defect,defect,0.457,0.62,False
+usk_test,data set premium and defect only/data set/test/defect/1810.jpg,defect,defect,0.0002,0.671,False
+usk_test,data set premium and defect only/data set/test/defect/1811.jpg,defect,defect,0.0001,0.714,False
+usk_test,data set premium and defect only/data set/test/defect/1812.jpg,defect,defect,0.0146,0.559,False
+usk_test,data set premium and defect only/data set/test/defect/1813.jpg,defect,defect,0.0005,0.727,False
+usk_test,data set premium and defect only/data set/test/defect/1814.jpg,defect,defect,0.0027,0.718,False
+usk_test,data set premium and defect only/data set/test/defect/1815.jpg,defect,defect,0.0,0.856,False
+usk_test,data set premium and defect only/data set/test/defect/1816.jpg,defect,defect,0.0,0.62,False
+usk_test,data set premium and defect only/data set/test/defect/1817.jpg,defect,premium,0.998,0.638,False
+usk_test,data set premium and defect only/data set/test/defect/1818.jpg,defect,defect,0.0006,0.842,False
+usk_test,data set premium and defect only/data set/test/defect/1819.jpg,defect,defect,0.0164,0.576,False
+usk_test,data set premium and defect only/data set/test/defect/1820.jpg,defect,defect,0.1992,0.637,False
+usk_test,data set premium and defect only/data set/test/defect/1821.jpg,defect,defect,0.2517,0.596,False
+usk_test,data set premium and defect only/data set/test/defect/1822.jpg,defect,defect,0.3363,0.427,False
+usk_test,data set premium and defect only/data set/test/defect/1823.jpg,defect,defect,0.0008,0.649,False
+usk_test,data set premium and defect only/data set/test/defect/1824.jpg,defect,defect,0.0003,1.036,True
+usk_test,data set premium and defect only/data set/test/defect/1825.jpg,defect,defect,0.0011,0.477,False
+usk_test,data set premium and defect only/data set/test/defect/1826.jpg,defect,defect,0.0058,0.604,False
+usk_test,data set premium and defect only/data set/test/defect/1827.jpg,defect,defect,0.1352,0.81,False
+usk_test,data set premium and defect only/data set/test/defect/1828.jpg,defect,defect,0.0009,0.799,False
+usk_test,data set premium and defect only/data set/test/defect/1829.jpg,defect,defect,0.0092,0.444,False
+usk_test,data set premium and defect only/data set/test/defect/1830.jpg,defect,defect,0.2932,0.428,False
+usk_test,data set premium and defect only/data set/test/defect/1831.jpg,defect,defect,0.0001,0.713,False
+usk_test,data set premium and defect only/data set/test/defect/1832.jpg,defect,defect,0.0051,0.611,False
+usk_test,data set premium and defect only/data set/test/defect/1833.jpg,defect,defect,0.3025,0.883,False
+usk_test,data set premium and defect only/data set/test/defect/1834.jpg,defect,defect,0.1908,0.611,False
+usk_test,data set premium and defect only/data set/test/defect/1835.jpg,defect,defect,0.0,0.776,False
+usk_test,data set premium and defect only/data set/test/defect/1836.jpg,defect,premium,0.6902,0.551,False
+usk_test,data set premium and defect only/data set/test/defect/1837.jpg,defect,defect,0.0047,0.583,False
+usk_test,data set premium and defect only/data set/test/defect/1838.jpg,defect,defect,0.0116,0.641,False
+usk_test,data set premium and defect only/data set/test/defect/1839.jpg,defect,defect,0.0001,0.733,False
+usk_test,data set premium and defect only/data set/test/defect/1840.jpg,defect,defect,0.0002,0.685,False
+usk_test,data set premium and defect only/data set/test/defect/1841.jpg,defect,defect,0.0007,0.84,False
+usk_test,data set premium and defect only/data set/test/defect/1842.jpg,defect,defect,0.0032,0.533,False
+usk_test,data set premium and defect only/data set/test/defect/1843.jpg,defect,defect,0.0009,0.529,False
+usk_test,data set premium and defect only/data set/test/defect/1844.jpg,defect,defect,0.1768,0.43,False
+usk_test,data set premium and defect only/data set/test/defect/1845.jpg,defect,defect,0.0022,0.626,False
+usk_test,data set premium and defect only/data set/test/defect/1846.jpg,defect,defect,0.0029,0.549,False
+usk_test,data set premium and defect only/data set/test/defect/1847.jpg,defect,premium,0.7819,0.472,False
+usk_test,data set premium and defect only/data set/test/defect/1848.jpg,defect,defect,0.0071,0.605,False
+usk_test,data set premium and defect only/data set/test/defect/1849.jpg,defect,defect,0.0012,0.646,False
+usk_test,data set premium and defect only/data set/test/defect/1850.jpg,defect,premium,0.6008,0.671,False
+usk_test,data set premium and defect only/data set/test/defect/1851.jpg,defect,defect,0.0786,0.839,False
+usk_test,data set premium and defect only/data set/test/defect/1852.jpg,defect,defect,0.0597,0.639,False
+usk_test,data set premium and defect only/data set/test/defect/1853.jpg,defect,defect,0.0007,0.517,False
+usk_test,data set premium and defect only/data set/test/defect/1854.jpg,defect,defect,0.0053,0.542,False
+usk_test,data set premium and defect only/data set/test/defect/1855.jpg,defect,defect,0.0101,0.534,False
+usk_test,data set premium and defect only/data set/test/defect/1856.jpg,defect,defect,0.0001,0.758,False
+usk_test,data set premium and defect only/data set/test/defect/1857.jpg,defect,defect,0.0061,0.501,False
+usk_test,data set premium and defect only/data set/test/defect/1858.jpg,defect,defect,0.0011,0.833,False
+usk_test,data set premium and defect only/data set/test/defect/1859.jpg,defect,defect,0.0001,0.53,False
+usk_test,data set premium and defect only/data set/test/defect/1860.jpg,defect,defect,0.0001,0.65,False
+usk_test,data set premium and defect only/data set/test/defect/1861.jpg,defect,defect,0.0256,0.67,False
+usk_test,data set premium and defect only/data set/test/defect/1862.jpg,defect,defect,0.0002,0.583,False
+usk_test,data set premium and defect only/data set/test/defect/1863.jpg,defect,defect,0.331,0.659,False
+usk_test,data set premium and defect only/data set/test/defect/1864.jpg,defect,defect,0.2038,0.67,False
+usk_test,data set premium and defect only/data set/test/defect/1865.jpg,defect,defect,0.0001,1.052,True
+usk_test,data set premium and defect only/data set/test/defect/1866.jpg,defect,defect,0.0008,0.483,False
+usk_test,data set premium and defect only/data set/test/defect/1867.jpg,defect,defect,0.0179,0.485,False
+usk_test,data set premium and defect only/data set/test/defect/1868.jpg,defect,defect,0.1721,0.535,False
+usk_test,data set premium and defect only/data set/test/defect/1869.jpg,defect,defect,0.0,0.572,False
+usk_test,data set premium and defect only/data set/test/defect/1870.jpg,defect,defect,0.0092,0.478,False
+usk_test,data set premium and defect only/data set/test/defect/1871.jpg,defect,defect,0.0795,0.601,False
+usk_test,data set premium and defect only/data set/test/defect/1872.jpg,defect,defect,0.2155,0.696,False
+usk_test,data set premium and defect only/data set/test/defect/1873.jpg,defect,defect,0.0016,0.7,False
+usk_test,data set premium and defect only/data set/test/defect/1874.jpg,defect,defect,0.1478,0.605,False
+usk_test,data set premium and defect only/data set/test/defect/1875.jpg,defect,defect,0.0,0.684,False
+usk_test,data set premium and defect only/data set/test/defect/1876.jpg,defect,defect,0.0614,0.566,False
+usk_test,data set premium and defect only/data set/test/defect/1877.jpg,defect,defect,0.0208,0.816,False
+usk_test,data set premium and defect only/data set/test/defect/1878.jpg,defect,defect,0.0003,0.605,False
+usk_test,data set premium and defect only/data set/test/defect/1879.jpg,defect,defect,0.4912,0.539,False
+usk_test,data set premium and defect only/data set/test/defect/1880.jpg,defect,defect,0.0,0.764,False
+usk_test,data set premium and defect only/data set/test/defect/1881.jpg,defect,defect,0.0159,0.559,False
+usk_test,data set premium and defect only/data set/test/defect/1882.jpg,defect,defect,0.0012,0.5,False
+usk_test,data set premium and defect only/data set/test/defect/1883.jpg,defect,defect,0.0025,0.765,False
+usk_test,data set premium and defect only/data set/test/defect/1884.jpg,defect,defect,0.005,0.656,False
+usk_test,data set premium and defect only/data set/test/defect/1885.jpg,defect,defect,0.0007,0.579,False
+usk_test,data set premium and defect only/data set/test/defect/1886.jpg,defect,defect,0.0624,0.436,False
+usk_test,data set premium and defect only/data set/test/defect/1887.jpg,defect,defect,0.235,0.492,False
+usk_test,data set premium and defect only/data set/test/defect/1888.jpg,defect,defect,0.0377,0.749,False
+usk_test,data set premium and defect only/data set/test/defect/1889.jpg,defect,defect,0.0103,0.677,False
+usk_test,data set premium and defect only/data set/test/defect/1890.jpg,defect,defect,0.0,0.791,False
+usk_test,data set premium and defect only/data set/test/defect/1891.jpg,defect,defect,0.3177,0.551,False
+usk_test,data set premium and defect only/data set/test/defect/1892.jpg,defect,defect,0.0069,0.665,False
+usk_test,data set premium and defect only/data set/test/defect/1893.jpg,defect,defect,0.0,0.46,False
+usk_test,data set premium and defect only/data set/test/defect/1894.jpg,defect,defect,0.0026,0.655,False
+usk_test,data set premium and defect only/data set/test/defect/1895.jpg,defect,defect,0.1346,0.496,False
+usk_test,data set premium and defect only/data set/test/defect/1896.jpg,defect,defect,0.0024,0.468,False
+usk_test,data set premium and defect only/data set/test/defect/1897.jpg,defect,defect,0.0349,0.738,False
+usk_test,data set premium and defect only/data set/test/defect/1898.jpg,defect,defect,0.0026,0.659,False
+usk_test,data set premium and defect only/data set/test/defect/1899.jpg,defect,defect,0.051,0.594,False
+usk_test,data set premium and defect only/data set/test/defect/1900.jpg,defect,defect,0.0212,0.637,False
+usk_test,data set premium and defect only/data set/test/defect/1901.jpg,defect,defect,0.0003,0.577,False
+usk_test,data set premium and defect only/data set/test/defect/1902.jpg,defect,defect,0.0101,0.605,False
+usk_test,data set premium and defect only/data set/test/defect/1903.jpg,defect,defect,0.0001,0.658,False
+usk_test,data set premium and defect only/data set/test/defect/1904.jpg,defect,defect,0.0535,0.459,False
+usk_test,data set premium and defect only/data set/test/defect/1905.jpg,defect,defect,0.0004,0.663,False
+usk_test,data set premium and defect only/data set/test/defect/1906.jpg,defect,defect,0.0587,0.668,False
+usk_test,data set premium and defect only/data set/test/defect/1907.jpg,defect,defect,0.0119,0.636,False
+usk_test,data set premium and defect only/data set/test/defect/1908.jpg,defect,defect,0.0002,0.637,False
+usk_test,data set premium and defect only/data set/test/defect/1909.jpg,defect,defect,0.0023,0.559,False
+usk_test,data set premium and defect only/data set/test/defect/1910.jpg,defect,defect,0.0004,0.574,False
+usk_test,data set premium and defect only/data set/test/defect/1911.jpg,defect,defect,0.0071,0.805,False
+usk_test,data set premium and defect only/data set/test/defect/1912.jpg,defect,defect,0.0,0.517,False
+usk_test,data set premium and defect only/data set/test/defect/1913.jpg,defect,defect,0.191,0.535,False
+usk_test,data set premium and defect only/data set/test/defect/1914.jpg,defect,defect,0.0002,0.634,False
+usk_test,data set premium and defect only/data set/test/defect/1915.jpg,defect,defect,0.0114,0.842,False
+usk_test,data set premium and defect only/data set/test/defect/1916.jpg,defect,defect,0.0273,0.483,False
+usk_test,data set premium and defect only/data set/test/defect/1917.jpg,defect,defect,0.2058,0.691,False
+usk_test,data set premium and defect only/data set/test/defect/1918.jpg,defect,defect,0.0019,0.718,False
+usk_test,data set premium and defect only/data set/test/defect/1919.jpg,defect,defect,0.0373,1.102,True
+usk_test,data set premium and defect only/data set/test/defect/1920.jpg,defect,defect,0.0937,0.61,False
+usk_test,data set premium and defect only/data set/test/defect/1921.jpg,defect,defect,0.0281,0.455,False
+usk_test,data set premium and defect only/data set/test/defect/1922.jpg,defect,defect,0.0017,0.658,False
+usk_test,data set premium and defect only/data set/test/defect/1923.jpg,defect,defect,0.0002,0.62,False
+usk_test,data set premium and defect only/data set/test/defect/1924.jpg,defect,defect,0.0048,0.651,False
+usk_test,data set premium and defect only/data set/test/defect/1925.jpg,defect,defect,0.0117,0.746,False
+usk_test,data set premium and defect only/data set/test/defect/1926.jpg,defect,defect,0.1457,0.796,False
+usk_test,data set premium and defect only/data set/test/defect/1927.jpg,defect,defect,0.0007,0.616,False
+usk_test,data set premium and defect only/data set/test/defect/1928.jpg,defect,premium,0.9921,0.676,False
+usk_test,data set premium and defect only/data set/test/defect/1929.jpg,defect,premium,0.5553,0.582,False
+usk_test,data set premium and defect only/data set/test/defect/1930.jpg,defect,defect,0.0137,0.946,False
+usk_test,data set premium and defect only/data set/test/defect/1931.jpg,defect,defect,0.0003,0.542,False
+usk_test,data set premium and defect only/data set/test/defect/1932.jpg,defect,premium,0.5046,0.61,False
+usk_test,data set premium and defect only/data set/test/defect/1933.jpg,defect,defect,0.4428,0.41,False
+usk_test,data set premium and defect only/data set/test/defect/1934.jpg,defect,defect,0.0,0.628,False
+usk_test,data set premium and defect only/data set/test/defect/1935.jpg,defect,defect,0.017,0.452,False
+usk_test,data set premium and defect only/data set/test/defect/1936.jpg,defect,defect,0.0009,0.811,False
+usk_test,data set premium and defect only/data set/test/defect/1937.jpg,defect,defect,0.001,0.614,False
+usk_test,data set premium and defect only/data set/test/defect/1938.jpg,defect,defect,0.4023,0.608,False
+usk_test,data set premium and defect only/data set/test/defect/1939.jpg,defect,defect,0.0196,0.772,False
+usk_test,data set premium and defect only/data set/test/defect/1940.jpg,defect,defect,0.0057,0.791,False
+usk_test,data set premium and defect only/data set/test/defect/1941.jpg,defect,defect,0.0069,0.54,False
+usk_test,data set premium and defect only/data set/test/defect/1942.jpg,defect,defect,0.0,0.522,False
+usk_test,data set premium and defect only/data set/test/defect/1943.jpg,defect,defect,0.3607,0.777,False
+usk_test,data set premium and defect only/data set/test/defect/1944.jpg,defect,defect,0.2046,0.545,False
+usk_test,data set premium and defect only/data set/test/defect/1945.jpg,defect,defect,0.0589,0.582,False
+usk_test,data set premium and defect only/data set/test/defect/1946.jpg,defect,defect,0.0,0.682,False
+usk_test,data set premium and defect only/data set/test/defect/1947.jpg,defect,defect,0.0,0.847,False
+usk_test,data set premium and defect only/data set/test/defect/1948.jpg,defect,defect,0.0071,0.604,False
+usk_test,data set premium and defect only/data set/test/defect/1949.jpg,defect,defect,0.001,0.525,False
+usk_test,data set premium and defect only/data set/test/defect/1950.jpg,defect,premium,0.7555,0.562,False
+usk_test,data set premium and defect only/data set/test/defect/1951.jpg,defect,defect,0.1046,0.459,False
+usk_test,data set premium and defect only/data set/test/defect/1952.jpg,defect,premium,0.8835,0.714,False
+usk_test,data set premium and defect only/data set/test/defect/1953.jpg,defect,defect,0.0472,0.519,False
+usk_test,data set premium and defect only/data set/test/defect/1954.jpg,defect,defect,0.4963,0.52,False
+usk_test,data set premium and defect only/data set/test/defect/1955.jpg,defect,defect,0.0016,0.475,False
+usk_test,data set premium and defect only/data set/test/defect/1956.jpg,defect,defect,0.2018,0.474,False
+usk_test,data set premium and defect only/data set/test/defect/1957.jpg,defect,defect,0.3364,0.633,False
+usk_test,data set premium and defect only/data set/test/defect/1958.jpg,defect,defect,0.0011,0.761,False
+usk_test,data set premium and defect only/data set/test/defect/1959.jpg,defect,defect,0.003,0.491,False
+usk_test,data set premium and defect only/data set/test/defect/1960.jpg,defect,defect,0.0309,0.448,False
+usk_test,data set premium and defect only/data set/test/defect/1961.jpg,defect,defect,0.1181,0.595,False
+usk_test,data set premium and defect only/data set/test/defect/1962.jpg,defect,defect,0.0012,0.733,False
+usk_test,data set premium and defect only/data set/test/defect/1963.jpg,defect,defect,0.0,0.83,False
+usk_test,data set premium and defect only/data set/test/defect/1964.jpg,defect,premium,0.9678,0.576,False
+usk_test,data set premium and defect only/data set/test/defect/1965.jpg,defect,defect,0.0104,0.573,False
+usk_test,data set premium and defect only/data set/test/defect/1966.jpg,defect,defect,0.2525,0.648,False
+usk_test,data set premium and defect only/data set/test/defect/1967.jpg,defect,defect,0.0001,0.627,False
+usk_test,data set premium and defect only/data set/test/defect/1968.jpg,defect,defect,0.002,0.508,False
+usk_test,data set premium and defect only/data set/test/defect/1969.jpg,defect,defect,0.0148,0.599,False
+usk_test,data set premium and defect only/data set/test/defect/1970.jpg,defect,defect,0.0171,0.854,False
+usk_test,data set premium and defect only/data set/test/defect/1971.jpg,defect,defect,0.0171,0.639,False
+usk_test,data set premium and defect only/data set/test/defect/1972.jpg,defect,defect,0.0965,0.707,False
+usk_test,data set premium and defect only/data set/test/defect/1973.jpg,defect,defect,0.0887,0.724,False
+usk_test,data set premium and defect only/data set/test/defect/1974.jpg,defect,defect,0.0794,0.578,False
+usk_test,data set premium and defect only/data set/test/defect/1975.jpg,defect,defect,0.0039,0.611,False
+usk_test,data set premium and defect only/data set/test/defect/1976.jpg,defect,defect,0.1005,0.534,False
+usk_test,data set premium and defect only/data set/test/defect/1977.jpg,defect,premium,0.6897,0.539,False
+usk_test,data set premium and defect only/data set/test/defect/1978.jpg,defect,defect,0.0,0.6,False
+usk_test,data set premium and defect only/data set/test/defect/1979.jpg,defect,defect,0.0352,0.503,False
+usk_test,data set premium and defect only/data set/test/defect/1980.jpg,defect,defect,0.4889,0.659,False
+usk_test,data set premium and defect only/data set/test/defect/1981.jpg,defect,defect,0.0137,0.857,False
+usk_test,data set premium and defect only/data set/test/defect/1982.jpg,defect,premium,0.9798,0.579,False
+usk_test,data set premium and defect only/data set/test/defect/1983.jpg,defect,defect,0.2589,0.552,False
+usk_test,data set premium and defect only/data set/test/defect/1984.jpg,defect,defect,0.1416,0.584,False
+usk_test,data set premium and defect only/data set/test/defect/1985.jpg,defect,premium,0.8076,0.756,False
+usk_test,data set premium and defect only/data set/test/defect/1986.jpg,defect,premium,0.7704,0.681,False
+usk_test,data set premium and defect only/data set/test/defect/1987.jpg,defect,defect,0.2983,0.484,False
+usk_test,data set premium and defect only/data set/test/defect/1988.jpg,defect,defect,0.0852,0.723,False
+usk_test,data set premium and defect only/data set/test/defect/1989.jpg,defect,defect,0.0115,0.571,False
+usk_test,data set premium and defect only/data set/test/defect/1990.jpg,defect,defect,0.2822,0.693,False
+usk_test,data set premium and defect only/data set/test/defect/1991.jpg,defect,defect,0.0004,0.789,False
+usk_test,data set premium and defect only/data set/test/defect/1992.jpg,defect,defect,0.015,0.897,False
+usk_test,data set premium and defect only/data set/test/defect/1993.jpg,defect,defect,0.1665,0.794,False
+usk_test,data set premium and defect only/data set/test/defect/1994.jpg,defect,premium,0.8066,0.63,False
+usk_test,data set premium and defect only/data set/test/defect/1995.jpg,defect,defect,0.0001,0.689,False
+usk_test,data set premium and defect only/data set/test/defect/1996.jpg,defect,defect,0.0007,0.815,False
+usk_test,data set premium and defect only/data set/test/defect/1997.jpg,defect,premium,0.8088,0.803,False
+usk_test,data set premium and defect only/data set/test/defect/1998.jpg,defect,defect,0.0477,0.732,False
+usk_test,data set premium and defect only/data set/test/defect/1999.jpg,defect,defect,0.0257,0.67,False
+new_phone_test,02_data/new_photos/defect/IMG_20261127_003150.jpg,defect,premium,0.8653,0.643,False
+new_phone_test,02_data/new_photos/defect/IMG_20261127_003222.jpg,defect,premium,0.8353,0.885,False
+new_phone_test,02_data/new_photos/defect/IMG_20261127_003741.jpg,defect,premium,0.8738,0.569,False
+new_phone_test,02_data/new_photos/defect/IMG_20261127_003839.jpg,defect,defect,0.4367,1.061,True
+new_phone_test,02_data/new_photos/defect/IMG_20261127_004359.jpg,defect,premium,0.9489,0.475,False
+new_phone_test,02_data/new_photos/defect/IMG_20261127_004751.jpg,defect,defect,0.209,0.96,False
+new_phone_test,02_data/new_photos/defect/IMG_20261127_004834.jpg,defect,defect,0.0445,1.016,True
+new_phone_test,02_data/new_photos/defect/IMG_20261127_004941.jpg,defect,defect,0.1856,0.615,False
+new_phone_test,02_data/new_photos/defect/IMG_20261127_005623.jpg,defect,defect,0.4467,0.707,False
+new_phone_test,02_data/new_photos/defect/IMG_20261127_005748.jpg,defect,defect,0.267,0.476,False
+new_phone_test,02_data/new_photos/defect/IMG_20261127_010150.jpg,defect,premium,0.9774,0.506,False
+new_phone_test,02_data/new_photos/defect/IMG_20261127_010236.jpg,defect,premium,0.9471,0.685,False
+new_phone_test,02_data/new_photos/defect/IMG_20261127_010259.jpg,defect,premium,0.9173,0.507,False
+new_phone_test,02_data/new_photos/defect/IMG_20261127_010829.jpg,defect,premium,0.9157,0.738,False
+new_phone_test,02_data/new_photos/defect/IMG_20261127_010849.jpg,defect,defect,0.4738,0.736,False
+new_phone_test,02_data/new_photos/defect/IMG_20261127_011216.jpg,defect,premium,0.6317,0.766,False
+new_phone_test,02_data/new_photos/defect/IMG_20261127_011952.jpg,defect,defect,0.3028,0.721,False
+new_phone_test,02_data/new_photos/defect/IMG_20261127_012009.jpg,defect,defect,0.4999,0.652,False
+new_phone_test,02_data/new_photos/defect/IMG_20261127_012259.jpg,defect,premium,0.7623,0.497,False
+new_phone_test,02_data/new_photos/defect/IMG_20261127_012337.jpg,defect,defect,0.0976,0.877,False
+new_phone_test,02_data/new_photos/defect/IMG_20261127_012721.jpg,defect,defect,0.2808,0.634,False
+new_phone_test,02_data/new_photos/defect/IMG_20261127_012748.jpg,defect,defect,0.0978,0.899,False
+new_phone_test,02_data/new_photos/defect/IMG_20261127_013153.jpg,defect,premium,0.5413,0.557,False
+new_phone_test,02_data/new_photos/defect/IMG_20261127_013219.jpg,defect,premium,0.6598,0.489,False
+new_phone_test,02_data/new_photos/defect/IMG_20261127_013250.jpg,defect,defect,0.1182,0.85,False
+new_phone_test,02_data/new_photos/premium/IMG_20261127_003441.jpg,premium,premium,0.9173,0.872,False
+new_phone_test,02_data/new_photos/premium/IMG_20261127_003542.jpg,premium,premium,0.9845,0.86,False
+new_phone_test,02_data/new_photos/premium/IMG_20261127_003950.jpg,premium,premium,0.6705,0.825,False
+new_phone_test,02_data/new_photos/premium/IMG_20261127_004110.jpg,premium,premium,0.5701,0.385,False
+new_phone_test,02_data/new_photos/premium/IMG_20261127_004422.jpg,premium,premium,0.8007,0.62,False
+new_phone_test,02_data/new_photos/premium/IMG_20261127_005031.jpg,premium,premium,0.8416,0.425,False
+new_phone_test,02_data/new_photos/premium/IMG_20261127_005058.jpg,premium,premium,0.5416,0.526,False
+new_phone_test,02_data/new_photos/premium/IMG_20261127_005133.jpg,premium,premium,0.8836,0.43,False
+new_phone_test,02_data/new_photos/premium/IMG_20261127_005355.jpg,premium,defect,0.3262,0.815,False
+new_phone_test,02_data/new_photos/premium/IMG_20261127_005822.jpg,premium,premium,0.715,0.496,False
+new_phone_test,02_data/new_photos/premium/IMG_20261127_005901.jpg,premium,premium,0.9727,0.381,False
+new_phone_test,02_data/new_photos/premium/IMG_20261127_010357.jpg,premium,premium,0.9427,0.601,False
+new_phone_test,02_data/new_photos/premium/IMG_20261127_010454.jpg,premium,premium,0.9645,0.514,False
+new_phone_test,02_data/new_photos/premium/IMG_20261127_010538.jpg,premium,premium,0.7905,0.627,False
+new_phone_test,02_data/new_photos/premium/IMG_20261127_010644.jpg,premium,premium,0.7857,0.587,False
+new_phone_test,02_data/new_photos/premium/IMG_20261127_010936.jpg,premium,premium,0.9054,0.731,False
+new_phone_test,02_data/new_photos/premium/IMG_20261127_011026.jpg,premium,premium,0.9005,0.906,False
+new_phone_test,02_data/new_photos/premium/IMG_20261127_011630.jpg,premium,premium,0.6464,0.607,False
+new_phone_test,02_data/new_photos/premium/IMG_20261127_011733.jpg,premium,premium,0.9785,0.486,False
+new_phone_test,02_data/new_photos/premium/IMG_20261127_012059.jpg,premium,premium,0.9605,0.514,False
+new_phone_test,02_data/new_photos/premium/IMG_20261127_012158.jpg,premium,defect,0.1472,0.861,False
+new_phone_test,02_data/new_photos/premium/IMG_20261127_012500.jpg,premium,premium,0.961,0.437,False
+new_phone_test,02_data/new_photos/premium/IMG_20261127_012557.jpg,premium,premium,0.7782,0.631,False
+new_phone_test,02_data/new_photos/premium/IMG_20261127_012952.jpg,premium,premium,0.8582,0.458,False
+new_phone_test,02_data/new_photos/premium/IMG_20261127_013048.jpg,premium,premium,0.5874,0.409,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261110_164106_116.jpg,premium,premium,1.0,1.261,True
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261110_164559_365.jpg,premium,premium,0.9999,0.685,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261110_164651_202.jpg,premium,premium,0.9999,0.776,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261110_165008_759.jpg,premium,premium,0.9999,0.451,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261110_165044_263.jpg,premium,premium,1.0,0.796,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261110_165127_343.jpg,premium,premium,0.9999,0.85,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261110_165237_156.jpg,premium,premium,0.9993,0.929,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261110_165244_824.jpg,premium,premium,0.9988,0.83,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261110_165320_909.jpg,premium,premium,0.9998,0.449,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261110_165336_978.jpg,premium,premium,0.9999,0.726,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261110_165539_592.jpg,premium,premium,0.9989,0.964,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261110_165546_474.jpg,premium,premium,1.0,1.017,True
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261110_165633_095.jpg,premium,premium,1.0,0.934,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261110_165658_649.jpg,premium,premium,1.0,0.678,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261118_133028.jpg,premium,premium,0.9616,0.637,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261118_133038.jpg,premium,premium,0.9956,0.544,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261118_133211.jpg,premium,premium,0.9982,0.43,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261118_133636.jpg,premium,premium,0.9906,0.584,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261118_140010.jpg,premium,premium,0.9966,0.495,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261118_140020.jpg,premium,premium,0.9887,0.754,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261118_140235.jpg,premium,premium,0.9999,0.674,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261118_140246.jpg,premium,premium,0.9941,0.84,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261118_140357.jpg,premium,premium,0.9994,0.561,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261118_163543_092.jpg,premium,premium,0.9999,0.341,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261118_163650_492.jpg,premium,premium,0.9999,0.394,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261118_163736_886.jpg,premium,premium,0.9997,0.415,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261118_163738_744.jpg,premium,premium,0.9997,0.511,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261118_163741_499.jpg,premium,premium,0.9998,0.469,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261118_163800_024.jpg,premium,premium,0.9998,0.363,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261118_163805_986.jpg,premium,premium,0.9998,0.46,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261118_163952_767.jpg,premium,premium,0.9935,0.883,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261118_184306_956.jpg,premium,premium,0.9954,0.937,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261118_184357_328.jpg,premium,premium,1.0,1.012,True
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261118_184437_864.jpg,premium,premium,0.9995,0.59,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261118_184506_771.jpg,premium,premium,0.9997,0.77,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261118_184739_342.jpg,premium,premium,0.9993,0.633,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261118_184928_150.jpg,premium,premium,0.9998,0.99,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261118_185311_457.jpg,premium,premium,0.9914,0.836,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261118_185417_381.jpg,premium,premium,0.9999,0.683,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261118_185443_229.jpg,premium,premium,0.9812,0.898,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261118_185638_556.jpg,premium,premium,0.9997,0.683,False
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261118_185810_833.jpg,premium,premium,0.9988,1.12,True
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261118_185827_393.jpg,premium,premium,0.8088,1.054,True
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261118_190117_950.jpg,premium,premium,1.0,1.11,True
+old_own_eval,Own_dataset/Dataset/train/premium /IMG_20261118_190315_525.jpg,premium,premium,0.9985,0.588,False

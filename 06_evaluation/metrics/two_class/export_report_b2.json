@@ -1,0 +1,26 @@
+{
+  "file": "kapeklasipika_two_class_b2.tflite",
+  "size_mb": 4.73,
+  "precision": "float16",
+  "labels": [
+    "defect",
+    "premium"
+  ],
+  "input": {
+    "shape": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "dtype": "float32",
+    "pixels": "raw RGB 0-255"
+  },
+  "n_checked_validation": 877,
+  "class_agreement_pct": 99.89,
+  "max_prob_diff": 0.0832,
+  "flag_agreement_pct": 99.77,
+  "val_acc_keras": 0.9133,
+  "val_acc_tflite": 0.9122,
+  "colab_cpu_ms_per_image": 8.0
+}

@@ -1,0 +1,9 @@
+{
+  "model": "mobilenetv2_finetuned_long",
+  "n_components": 64,
+  "keep": 0.975,
+  "threshold": 101.35103830087895,
+  "pca_variance_kept": 0.7527477741241455,
+  "tflite_mb": 4.69,
+  "precision": "float16"
+}

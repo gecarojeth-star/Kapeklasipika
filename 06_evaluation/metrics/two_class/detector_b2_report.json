@@ -1,0 +1,75 @@
+{
+  "design": "v3_three_groups_own_spread",
+  "selection": "validation only; rule: phone VAL flagged <= 6 of 77, then highest VAL non-bean flag rate",
+  "threshold": 87.464,
+  "validation_table": [
+    {
+      "design": "v1_two_groups",
+      "threshold": 111.81,
+      "val_usk_flag_pct": 0.1,
+      "val_phone_flagged": 21,
+      "val_new_defect_flagged": 1,
+      "val_flowers_flag_pct": 10.4,
+      "val_cifar10_flag_pct": 13.2,
+      "val_coins_flag_pct": 0.0,
+      "val_nonbean_mean_pct": 7.9
+    },
+    {
+      "design": "v2_three_groups",
+      "threshold": 108.96,
+      "val_usk_flag_pct": 0.4,
+      "val_phone_flagged": 19,
+      "val_new_defect_flagged": 1,
+      "val_flowers_flag_pct": 19.8,
+      "val_cifar10_flag_pct": 25.6,
+      "val_coins_flag_pct": 0.0,
+      "val_nonbean_mean_pct": 15.1
+    },
+    {
+      "design": "v3_three_groups_own_spread",
+      "threshold": 87.46,
+      "val_usk_flag_pct": 1.8,
+      "val_phone_flagged": 8,
+      "val_new_defect_flagged": 2,
+      "val_flowers_flag_pct": 91.6,
+      "val_cifar10_flag_pct": 95.6,
+      "val_coins_flag_pct": 100.0,
+      "val_nonbean_mean_pct": 95.7
+    }
+  ],
+  "test_usk": {
+    "n": 800,
+    "flagged": 23,
+    "by_class": {
+      "defect": 8,
+      "premium": 15
+    }
+  },
+  "test_new_phone": {
+    "n": 50,
+    "flagged": 1,
+    "by_class": {
+      "defect": 1,
+      "premium": 0
+    }
+  },
+  "own_eval": {
+    "n": 45,
+    "flagged": 7
+  },
+  "flowers": {
+    "n": 500,
+    "flagged_pct": 91.8,
+    "auroc_vs_usk_test": 0.993
+  },
+  "cifar10": {
+    "n": 500,
+    "flagged_pct": 96.6,
+    "auroc_vs_usk_test": 0.995
+  },
+  "coins": {
+    "n": 300,
+    "flagged_pct": 100.0,
+    "auroc_vs_usk_test": 1.0
+  }
+}
