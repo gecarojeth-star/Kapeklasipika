@@ -1,0 +1,64 @@
+{
+  "chosen": "v3_three_groups_own_spread",
+  "rule": "own VAL flagged <= 4, then highest VAL non-bean flag rate (tie: fewer own flagged); else fewest own VAL flagged (tie: higher non-bean rate)",
+  "validation_table": [
+    {
+      "design": "v1_two_groups",
+      "threshold": 111.87,
+      "val_usk_flag_pct": 0.5,
+      "val_own_flagged": 18,
+      "val_flowers_flag_pct": 39.0,
+      "val_cifar10_flag_pct": 55.2,
+      "val_coins_flag_pct": 0.0,
+      "val_nonbean_mean_pct": 31.4
+    },
+    {
+      "design": "v2_three_groups",
+      "threshold": 110.21,
+      "val_usk_flag_pct": 0.6,
+      "val_own_flagged": 17,
+      "val_flowers_flag_pct": 90.4,
+      "val_cifar10_flag_pct": 96.6,
+      "val_coins_flag_pct": 13.3,
+      "val_nonbean_mean_pct": 66.8
+    },
+    {
+      "design": "v3_three_groups_own_spread",
+      "threshold": 90.38,
+      "val_usk_flag_pct": 2.4,
+      "val_own_flagged": 3,
+      "val_flowers_flag_pct": 100.0,
+      "val_cifar10_flag_pct": 100.0,
+      "val_coins_flag_pct": 100.0,
+      "val_nonbean_mean_pct": 100.0
+    }
+  ],
+  "threshold": 90.376,
+  "test": {
+    "n": 800,
+    "flagged": 29,
+    "by_class": {
+      "defect": 13,
+      "premium": 16
+    }
+  },
+  "own_eval": {
+    "n": 45,
+    "flagged": 5
+  },
+  "flowers": {
+    "n": 500,
+    "flagged_pct": 100.0,
+    "auroc_vs_usk_test": 1.0
+  },
+  "cifar10": {
+    "n": 500,
+    "flagged_pct": 100.0,
+    "auroc_vs_usk_test": 1.0
+  },
+  "coins": {
+    "n": 300,
+    "flagged_pct": 100.0,
+    "auroc_vs_usk_test": 0.998
+  }
+}

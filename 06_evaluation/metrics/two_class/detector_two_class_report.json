@@ -1,0 +1,50 @@
+{
+  "threshold": 111.869,
+  "pca_variance_kept": 0.7502,
+  "val": {
+    "n": 845,
+    "flagged": 22,
+    "flagged_pct": 2.6,
+    "by_class_source": {
+      "defect/usk": 4,
+      "premium/usk": 0,
+      "premium/own": 18
+    }
+  },
+  "test": {
+    "n": 800,
+    "flagged": 4,
+    "flagged_pct": 0.5,
+    "by_class_source": {
+      "defect/usk": 4,
+      "premium/usk": 0
+    }
+  },
+  "own_eval": {
+    "n": 45,
+    "flagged": 24,
+    "flagged_pct": 53.3,
+    "by_class_source": {
+      "premium/own": 24
+    }
+  },
+  "own_eval_before_production": {
+    "n": 45,
+    "flagged": 41
+  },
+  "flowers": {
+    "n": 500,
+    "flagged_pct": 37.6,
+    "auroc_vs_usk_test": 0.969
+  },
+  "cifar10": {
+    "n": 500,
+    "flagged_pct": 61.2,
+    "auroc_vs_usk_test": 0.985
+  },
+  "coins": {
+    "n": 300,
+    "flagged_pct": 0.0,
+    "auroc_vs_usk_test": 0.867
+  }
+}

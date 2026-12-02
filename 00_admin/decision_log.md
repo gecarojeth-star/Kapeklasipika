@@ -28,6 +28,12 @@ paper; later entries are dated when made.
 | D18 | 2026-11-04: Leave personal details out of documents until the end | Team request | - | team |
 | D19 | 2026-11-04: Remove the Live scan mode completely (screens, `lib/live/`, weight estimate, `camera` and `shared_preferences` packages) | Focus on upload / take photo; fewer parts that can break; the camera package was a likely source of crashes | Hiding the tab only | team |
 | D20 | 2026-11-04: Camera crash fixes: double-tap guard, error messages instead of silent failures, recovery of a photo when Android closes the app, safety downscale of huge images | The app crashed sometimes when taking a photo | - | `photo_page.dart`, `classifier.dart` |
+| D21 | 2026-11-23: Experiment 2 is a TWO-class model (Premium, Defect). Non-beans are handled only by the separate not-a-bean detector | Only Premium beans can be bought locally; team lead's instruction | 3 classes with mung beans as "Not a Target" (dropped) | team |
+| D22 | 2026-11-23: Mung beans dropped completely (not for training, not for testing) | Keep scope tight | Mung beans as a class or as a detector test | team |
+| D23 | 2026-11-23: Combine data through `02_data/two_class_exp/manifest.csv` (path, class, split, source, sha256) instead of merging folders. Own 300 photos split 210 train / 45 val / 45 own_eval, seed 42, balanced by day and image size; near-duplicate groups (phash <= 2 plus 2 forced pairs) kept together. own_eval is never used for training, tuning or model selection | Leakage control; anyone can repeat the split | Physically copying images into one folder | `02_data/two_class_exp/` |
+| D24 | 2026-11-24: Every own photo shows a different bean (confirmed by the photographer), so distance-4 phash pairs crossing splits are treated as different beans | First-hand knowledge of the collection | Moving the 2 pairs that reach own_eval | team |
+| D25 | 2026-11-24: E2 success targets, set BEFORE training: USK two-class test macro F1 >= 0.85; Defect recall >= 0.85; own_eval Premium recall >= 80% (>= 36/45); own_eval photos flagged not-a-bean <= 10% (<= 4/45) | Targets set before seeing results are an honest yardstick | - | team |
+| D26 | 2026-11-24: The production model, detector and datasets are never overwritten; E2 outputs go to new files in `05_modeling/models/two_class/` and `06_evaluation/metrics/two_class/` | Team lead's rule | - | team |
 
 ## Proposed, waiting for team approval
 

@@ -1,0 +1,5 @@
+set,n,flagged_as_not_bean,auroc
+USK-Coffee test beans (should be ACCEPTED),1599,0.03189493433395872,
+tf_flowers (should be REJECTED),500,0.828,0.9808130081300813
+CIFAR-10 (should be REJECTED),500,0.874,0.983984990619137
+Synthetic coins (should be REJECTED),300,0.86,0.9816572858036273

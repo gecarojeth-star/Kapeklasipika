@@ -1,0 +1,36 @@
+{
+  "file": "kapeklasipika_two_class.tflite",
+  "size_mb": 4.73,
+  "precision": "float16",
+  "labels": [
+    "defect",
+    "premium"
+  ],
+  "input": {
+    "shape": [
+      1,
+      224,
+      224,
+      3
+    ],
+    "dtype": "float32",
+    "pixels": "raw RGB 0-255"
+  },
+  "n_checked": 845,
+  "class_agreement_pct": 99.64,
+  "max_prob_diff": 0.044,
+  "flag_agreement_pct": 99.76,
+  "keras": {
+    "usk_test_acc": 0.9062,
+    "own_eval_premium": 45,
+    "usk_test_flagged": 29,
+    "own_eval_flagged": 5
+  },
+  "tflite": {
+    "usk_test_acc": 0.9075,
+    "own_eval_premium": 45,
+    "usk_test_flagged": 28,
+    "own_eval_flagged": 4
+  },
+  "colab_cpu_ms_per_image": 11.3
+}

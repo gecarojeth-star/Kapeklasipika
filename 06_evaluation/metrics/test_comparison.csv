@@ -1,0 +1,6 @@
+model,accuracy,macro_f1,defect_recall,beats_81.31%
+baseline_cnn,0.6729,0.5871,0.73,False
+mobilenetv2_head,0.753,0.7522,0.655,False
+mobilenetv2_finetuned,0.8593,0.8587,0.8125,True
+mobilenetv2_finetuned_long,0.8543,0.8523,0.8325,True
+Febriana et al. 2022 (ResNet-18),0.8131,,,

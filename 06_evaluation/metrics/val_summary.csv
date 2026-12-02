@@ -1,0 +1,5 @@
+model,train_acc,val_acc,gap,val_loss,total_params,trainable_params
+baseline_cnn,0.6349,0.5731,0.0618,0.9843,94660,94212
+mobilenetv2_head,0.7785,0.7544,0.0241,0.625,2263108,5124
+mobilenetv2_finetuned,0.8872,0.8425,0.0447,0.403,2263108,1668484
+mobilenetv2_finetuned_long,0.9008,0.8656,0.0352,0.3806,2263108,1668484
